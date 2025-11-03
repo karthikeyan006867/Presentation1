@@ -268,9 +268,3690 @@
     </div>
 
     <script>
-        // Initialize presentation variables
+        // All slide HTML content
+        const slides = [
+            // Page 1
+            `<!DOCTYPE html>
+            <html lang="en">
+            <head>
+                <meta charset="UTF-8">
+                <meta name="viewport" content="width=device-width, initial-scale=1.0">
+                <title>Overuse of Digital Devices</title>
+                <link href="https://fonts.googleapis.com/css2?family=Source+Sans+Pro:wght@300;400;600;700&display=swap" rel="stylesheet">
+                <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+                <style>
+                    * {
+                        margin: 0;
+                        padding: 0;
+                        box-sizing: border-box;
+                    }
+                    body {
+                        font-family: 'Source Sans Pro', sans-serif;
+                        color: #ffffff;
+                    }
+                    .slide {
+                        width: 1280px;
+                        height: 720px;
+                        position: relative;
+                        overflow: hidden;
+                        background-image: url('https://sfile.chatglm.cn/images-ppt/9050a2515efc.jpg');
+                        background-size: cover;
+                        background-position: center;
+                    }
+                    .overlay {
+                        position: absolute;
+                        top: 0;
+                        left: 0;
+                        width: 100%;
+                        height: 100%;
+                        background-color: rgba(13, 27, 42, 0.85);
+                        display: flex;
+                        flex-direction: column;
+                        justify-content: center;
+                        align-items: center;
+                        text-align: center;
+                        padding: 0 120px;
+                    }
+                    .title {
+                        font-size: 64px;
+                        font-weight: 700;
+                        margin-bottom: 20px;
+                        color: #ffffff;
+                        line-height: 1.2;
+                    }
+                    .subtitle {
+                        font-size: 24px;
+                        font-weight: 400;
+                        color: #64B5F6;
+                        max-width: 800px;
+                    }
+                    .accent {
+                        color: #90CAF9;
+                    }
+                    .author {
+                        position: absolute;
+                        bottom: 50px;
+                        font-size: 20px;
+                        color: #90CAF9;
+                    }
+                </style>
+            </head>
+            <body>
+                <div class="slide">
+                    <div class="overlay">
+                        <h1 class="title">Overuse of <span class="accent">Digital Devices</span></h1>
+                        <p class="subtitle">Understanding the Impact and Finding Balance</p>
+                        <p class="author">Made by Pravav Karthick</p>
+                    </div>
+                </div>
+            </body>
+            </html>`,
+            
+            // Page 2
+            `<!DOCTYPE html>
+            <html lang="en">
+            <head>
+                <meta charset="UTF-8">
+                <meta name="viewport" content="width=device-width, initial-scale=1.0">
+                <title>The Digital Dilemma</title>
+                <link href="https://fonts.googleapis.com/css2?family=Source+Sans+Pro:wght@300;400;600;700&display=swap" rel="stylesheet">
+                <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+                <style>
+                    * {
+                        margin: 0;
+                        padding: 0;
+                        box-sizing: border-box;
+                    }
+                    body {
+                        font-family: 'Source Sans Pro', sans-serif;
+                        color: #ffffff;
+                    }
+                    .slide {
+                        width: 1280px;
+                        min-height: 720px;
+                        position: relative;
+                        overflow: hidden;
+                        background-color: #0D1B2A;
+                        display: flex;
+                        flex-direction: column;
+                    }
+                    .content {
+                        flex-grow: 1;
+                        display: flex;
+                        padding: 60px 70px;
+                    }
+                    .left-content {
+                        flex: 1;
+                        display: flex;
+                        flex-direction: column;
+                        justify-content: center;
+                    }
+                    .right-content {
+                        flex: 1;
+                        display: flex;
+                        justify-content: center;
+                        align-items: center;
+                    }
+                    .title {
+                        font-size: 40px;
+                        font-weight: 700;
+                        margin-bottom: 40px;
+                        color: #ffffff;
+                    }
+                    .accent {
+                        color: #64B5F6;
+                    }
+                    .bullet-points {
+                        list-style: none;
+                    }
+                    .bullet-point {
+                        display: flex;
+                        align-items: flex-start;
+                        margin-bottom: 24px;
+                        font-size: 20px;
+                    }
+                    .bullet-point i {
+                        color: #64B5F6;
+                        margin-right: 16px;
+                        font-size: 24px;
+                    }
+                    .bullet-point-text {
+                        flex: 1;
+                    }
+                    .highlight {
+                        font-weight: 600;
+                        color: #90CAF9;
+                    }
+                    .image-container {
+                        width: 90%;
+                        height: 90%;
+                        border-radius: 12px;
+                        overflow: hidden;
+                        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+                    }
+                    .image-container img {
+                        width: 100%;
+                        height: 100%;
+                        object-fit: cover;
+                    }
+                </style>
+            </head>
+            <body>
+                <div class="slide">
+                    <div class="content">
+                        <div class="left-content">
+                            <h1 class="title">The <span class="accent">Digital Dilemma</span></h1>
+                            <ul class="bullet-points">
+                                <li class="bullet-point">
+                                    <i class="material-icons">devices</i>
+                                    <span class="bullet-point-text"><span class="highlight">Ubiquitous presence</span> of digital devices in daily life</span>
+                                </li>
+                                <li class="bullet-point">
+                                    <i class="material-icons">balance</i>
+                                    <span class="bullet-point-text">Fine line between <span class="highlight">useful and excessive</span> use</span>
+                                </li>
+                                <li class="bullet-point">
+                                    <i class="material-icons">group</i>
+                                    <span class="bullet-point-text">Growing concern affecting <span class="highlight">all age groups</span></span>
+                                </li>
+                                <li class="bullet-point">
+                                    <i class="material-icons">warning</i>
+                                    <span class="bullet-point-text">Significant impacts on <span class="highlight">physical and mental health</span></span>
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="right-content">
+                            <div class="image-container">
+                                <img src="https://sfile.chatglm.cn/images-ppt/7cd9515f3ab3.jpg" alt="Person using smartphone in dark">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </body>
+            </html>`,
+            
+            // Page 3
+            `<!DOCTYPE html>
+            <html lang="en">
+            <head>
+                <meta charset="UTF-8">
+                <meta name="viewport" content="width=device-width, initial-scale=1.0">
+                <title>Screen Time Trends Over the Years</title>
+                <link href="https://fonts.googleapis.com/css2?family=Source+Sans+Pro:wght@300;400;600;700&display=swap" rel="stylesheet">
+                <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+                <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+                <style>
+                    * {
+                        margin: 0;
+                        padding: 0;
+                        box-sizing: border-box;
+                    }
+                    body {
+                        font-family: 'Source Sans Pro', sans-serif;
+                        color: #ffffff;
+                    }
+                    .slide {
+                        width: 1280px;
+                        min-height: 720px;
+                        position: relative;
+                        overflow: hidden;
+                        background-color: #0D1B2A;
+                        display: flex;
+                        flex-direction: column;
+                    }
+                    .content {
+                        flex-grow: 1;
+                        display: flex;
+                        flex-direction: column;
+                        padding: 60px 70px;
+                    }
+                    .title {
+                        font-size: 40px;
+                        font-weight: 700;
+                        margin-bottom: 30px;
+                        color: #ffffff;
+                    }
+                    .accent {
+                        color: #64B5F6;
+                    }
+                    .chart-container {
+                        flex-grow: 1;
+                        position: relative;
+                        height: 400px;
+                        margin-bottom: 30px;
+                    }
+                    .insights {
+                        display: flex;
+                        justify-content: space-between;
+                        gap: 20px;
+                    }
+                    .insight-box {
+                        flex: 1;
+                        background-color: rgba(100, 181, 246, 0.1);
+                        border-radius: 12px;
+                        padding: 20px;
+                        display: flex;
+                        align-items: center;
+                    }
+                    .insight-icon {
+                        color: #64B5F6;
+                        font-size: 32px;
+                        margin-right: 16px;
+                    }
+                    .insight-text {
+                        font-size: 18px;
+                        line-height: 1.4;
+                    }
+                    .highlight {
+                        font-weight: 600;
+                        color: #90CAF9;
+                    }
+                    .milestone {
+                        font-weight: 600;
+                        color: #FF7043;
+                    }
+                </style>
+            </head>
+            <body>
+                <div class="slide">
+                    <div class="content">
+                        <h1 class="title">Screen Time <span class="accent">Trends Over the Years</span></h1>
+                        
+                        <div class="chart-container">
+                            <canvas id="screenTimeChart"></canvas>
+                        </div>
+                        
+                        <div class="insights">
+                            <div class="insight-box">
+                                <i class="material-icons insight-icon">trending_up</i>
+                                <div class="insight-text">
+                                    <span class="highlight">+237%</span> increase in average daily screen time since 2010
+                                </div>
+                            </div>
+                            <div class="insight-box">
+                                <i class="material-icons insight-icon">smartphone</i>
+                                <div class="insight-text">
+                                    <span class="milestone">Smartphone adoption</span> triggered major surge in 2012-2015
+                                </div>
+                            </div>
+                            <div class="insight-box">
+                                <i class="material-icons insight-icon">coronavirus</i>
+                                <div class="insight-text">
+                                    <span class="milestone">COVID-19 pandemic</span> accelerated usage by 40% in 2020
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <script>
+                    document.addEventListener('DOMContentLoaded', function() {
+                        const ctx = document.getElementById('screenTimeChart').getContext('2d');
+                        
+                        const gradientFill = ctx.createLinearGradient(0, 0, 0, 400);
+                        gradientFill.addColorStop(0, 'rgba(100, 181, 246, 0.5)');
+                        gradientFill.addColorStop(1, 'rgba(100, 181, 246, 0.05)');
+                        
+                        const chart = new Chart(ctx, {
+                            type: 'line',
+                            data: {
+                                labels: ['2010', '2012', '2014', '2016', '2018', '2020', '2022', '2025'],
+                                datasets: [{
+                                    label: 'Average Daily Screen Time (hours)',
+                                    data: [2.4, 3.2, 4.1, 4.8, 5.3, 7.2, 6.8, 5.8],
+                                    borderColor: '#64B5F6',
+                                    backgroundColor: gradientFill,
+                                    borderWidth: 3,
+                                    pointBackgroundColor: '#64B5F6',
+                                    pointBorderColor: '#ffffff',
+                                    pointRadius: 5,
+                                    pointHoverRadius: 7,
+                                    fill: true,
+                                    tension: 0.3
+                                }]
+                            },
+                            options: {
+                                responsive: true,
+                                maintainAspectRatio: false,
+                                plugins: {
+                                    legend: {
+                                        display: false
+                                    },
+                                    tooltip: {
+                                        backgroundColor: 'rgba(13, 27, 42, 0.8)',
+                                        titleColor: '#ffffff',
+                                        bodyColor: '#ffffff',
+                                        titleFont: {
+                                            size: 16,
+                                            weight: 'bold'
+                                        },
+                                        bodyFont: {
+                                            size: 14
+                                        },
+                                        padding: 12,
+                                        displayColors: false,
+                                        callbacks: {
+                                            label: function(context) {
+                                                return context.parsed.y + ' hours per day';
+                                            }
+                                        }
+                                    }
+                                },
+                                scales: {
+                                    x: {
+                                        grid: {
+                                            color: 'rgba(255, 255, 255, 0.1)'
+                                        },
+                                        ticks: {
+                                            color: '#90CAF9',
+                                            font: {
+                                                size: 14
+                                            }
+                                        }
+                                    },
+                                    y: {
+                                        beginAtZero: true,
+                                        grid: {
+                                            color: 'rgba(255, 255, 255, 0.1)'
+                                        },
+                                        ticks: {
+                                            color: '#90CAF9',
+                                            font: {
+                                                size: 14
+                                            },
+                                            callback: function(value) {
+                                                return value + 'h';
+                                            }
+                                        }
+                                    }
+                                }
+                            }
+                        });
+                    });
+                </script>
+            </body>
+            </html>`,
+            
+            // Page 4
+            `<!DOCTYPE html>
+            <html lang="en">
+            <head>
+                <meta charset="UTF-8">
+                <meta name="viewport" content="width=device-width, initial-scale=1.0">
+                <title>By the Numbers</title>
+                <link href="https://fonts.googleapis.com/css2?family=Source+Sans+Pro:wght@300;400;600;700&display=swap" rel="stylesheet">
+                <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+                <style>
+                    * {
+                        margin: 0;
+                        padding: 0;
+                        box-sizing: border-box;
+                    }
+                    body {
+                        font-family: 'Source Sans Pro', sans-serif;
+                        color: #ffffff;
+                    }
+                    .slide {
+                        width: 1280px;
+                        min-height: 720px;
+                        position: relative;
+                        overflow: hidden;
+                        background-color: #0D1B2A;
+                        display: flex;
+                        flex-direction: column;
+                    }
+                    .content {
+                        flex-grow: 1;
+                        display: flex;
+                        padding: 60px 70px;
+                    }
+                    .title {
+                        font-size: 40px;
+                        font-weight: 700;
+                        margin-bottom: 40px;
+                        color: #ffffff;
+                    }
+                    .accent {
+                        color: #64B5F6;
+                    }
+                    .stats-container {
+                        display: flex;
+                        flex-wrap: wrap;
+                        gap: 30px;
+                        width: 100%;
+                    }
+                    .stat-card {
+                        flex: 1 1 calc(50% - 15px);
+                        background-color: rgba(100, 181, 246, 0.1);
+                        border-radius: 12px;
+                        padding: 24px;
+                        display: flex;
+                        align-items: center;
+                        transition: transform 0.3s ease;
+                    }
+                    .stat-card:hover {
+                        transform: translateY(-5px);
+                        background-color: rgba(100, 181, 246, 0.15);
+                    }
+                    .stat-icon {
+                        margin-right: 20px;
+                        color: #64B5F6;
+                        font-size: 40px;
+                    }
+                    .stat-content {
+                        flex: 1;
+                    }
+                    .stat-number {
+                        font-size: 36px;
+                        font-weight: 700;
+                        color: #90CAF9;
+                        margin-bottom: 8px;
+                    }
+                    .stat-text {
+                        font-size: 18px;
+                        line-height: 1.4;
+                    }
+                    .highlight {
+                        font-weight: 600;
+                        color: #90CAF9;
+                    }
+                </style>
+            </head>
+            <body>
+                <div class="slide">
+                    <div class="content">
+                        <div style="width: 100%;">
+                            <h1 class="title">By the <span class="accent">Numbers</span></h1>
+                            <div class="stats-container">
+                                <div class="stat-card">
+                                    <i class="material-icons stat-icon">schedule</i>
+                                    <div class="stat-content">
+                                        <div class="stat-number">5h 16m</div>
+                                        <div class="stat-text">Average daily screen time for Americans</div>
+                                    </div>
+                                </div>
+                                <div class="stat-card">
+                                    <i class="material-icons stat-icon">lock_open</i>
+                                    <div class="stat-content">
+                                        <div class="stat-number">150×</div>
+                                        <div class="stat-text">Daily phone unlocks per user</div>
+                                    </div>
+                                </div>
+                                <div class="stat-card">
+                                    <i class="material-icons stat-icon">bedtime</i>
+                                    <div class="stat-content">
+                                        <div class="stat-number">87%</div>
+                                        <div class="stat-text">Check devices within an hour of sleeping or waking</div>
+                                    </div>
+                                </div>
+                                <div class="stat-card">
+                                    <i class="material-icons stat-icon">hotel</i>
+                                    <div class="stat-content">
+                                        <div class="stat-number">71%</div>
+                                        <div class="stat-text">Sleep with or next to their phones</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </body>
+            </html>`,
+            
+            // Page 5
+            `<!DOCTYPE html>
+            <html lang="en">
+            <head>
+                <meta charset="UTF-8">
+                <meta name="viewport" content="width=device-width, initial-scale=1.0">
+                <title>Constant Interruptions</title>
+                <link href="https://fonts.googleapis.com/css2?family=Source+Sans+Pro:wght@300;400;600;700&display=swap" rel="stylesheet">
+                <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+                <style>
+                    * {
+                        margin: 0;
+                        padding: 0;
+                        box-sizing: border-box;
+                    }
+                    body {
+                        font-family: 'Source Sans Pro', sans-serif;
+                        color: #ffffff;
+                    }
+                    .slide {
+                        width: 1280px;
+                        min-height: 720px;
+                        position: relative;
+                        overflow: hidden;
+                        background-color: #0D1B2A;
+                        display: flex;
+                        flex-direction: column;
+                    }
+                    .content {
+                        flex-grow: 1;
+                        display: flex;
+                        padding: 60px 70px;
+                    }
+                    .title {
+                        font-size: 40px;
+                        font-weight: 700;
+                        margin-bottom: 40px;
+                        color: #ffffff;
+                    }
+                    .accent {
+                        color: #64B5F6;
+                    }
+                    .interruptions-container {
+                        display: flex;
+                        flex-wrap: wrap;
+                        gap: 30px;
+                        width: 100%;
+                    }
+                    .interruption-card {
+                        flex: 1 1 calc(50% - 15px);
+                        background-color: rgba(100, 181, 246, 0.1);
+                        border-radius: 12px;
+                        padding: 24px;
+                        display: flex;
+                        align-items: center;
+                        transition: transform 0.3s ease;
+                    }
+                    .interruption-card:hover {
+                        transform: translateY(-5px);
+                        background-color: rgba(100, 181, 246, 0.15);
+                    }
+                    .interruption-icon {
+                        margin-right: 20px;
+                        color: #64B5F6;
+                        font-size: 40px;
+                    }
+                    .interruption-content {
+                        flex: 1;
+                    }
+                    .interruption-number {
+                        font-size: 36px;
+                        font-weight: 700;
+                        color: #90CAF9;
+                        margin-bottom: 8px;
+                    }
+                    .interruption-text {
+                        font-size: 18px;
+                        line-height: 1.4;
+                    }
+                    .highlight {
+                        font-weight: 600;
+                        color: #90CAF9;
+                    }
+                </style>
+            </head>
+            <body>
+                <div class="slide">
+                    <div class="content">
+                        <div style="width: 100%;">
+                            <h1 class="title">Constant <span class="accent">Interruptions</span></h1>
+                            <div class="interruptions-container">
+                                <div class="interruption-card">
+                                    <i class="material-icons interruption-icon">smartphone</i>
+                                    <div class="interruption-content">
+                                        <div class="interruption-number">63×</div>
+                                        <div class="interruption-text">Daily phone checks per user</div>
+                                    </div>
+                                </div>
+                                <div class="interruption-card">
+                                    <i class="material-icons interruption-icon">people</i>
+                                    <div class="interruption-content">
+                                        <div class="interruption-number">86%</div>
+                                        <div class="interruption-text">Check devices during conversations</div>
+                                    </div>
+                                </div>
+                                <div class="interruption-card">
+                                    <i class="material-icons interruption-icon">wc</i>
+                                    <div class="interruption-content">
+                                        <div class="interruption-number">75%</div>
+                                        <div class="interruption-text">Check phones while using bathroom</div>
+                                    </div>
+                                </div>
+                                <div class="interruption-card">
+                                    <i class="material-icons interruption-icon">chat</i>
+                                    <div class="interruption-content">
+                                        <div class="interruption-number">30%</div>
+                                        <div class="interruption-text">Message instead of face-to-face talk</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </body>
+            </html>`,
+            
+            // Page 6
+            `<!DOCTYPE html>
+            <html lang="en">
+            <head>
+                <meta charset="UTF-8">
+                <meta name="viewport" content="width=device-width, initial-scale=1.0">
+                <title>Digital Device Usage by Age Group</title>
+                <link href="https://fonts.googleapis.com/css2?family=Source+Sans+Pro:wght@300;400;600;700&display=swap" rel="stylesheet">
+                <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+                <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+                <style>
+                    * {
+                        margin: 0;
+                        padding: 0;
+                        box-sizing: border-box;
+                    }
+                    body {
+                        font-family: 'Source Sans Pro', sans-serif;
+                        color: #ffffff;
+                    }
+                    .slide {
+                        width: 1280px;
+                        min-height: 720px;
+                        position: relative;
+                        overflow: hidden;
+                        background-color: #0D1B2A;
+                        display: flex;
+                        flex-direction: column;
+                    }
+                    .content {
+                        flex-grow: 1;
+                        display: flex;
+                        flex-direction: column;
+                        padding: 60px 70px;
+                    }
+                    .title {
+                        font-size: 40px;
+                        font-weight: 700;
+                        margin-bottom: 30px;
+                        color: #ffffff;
+                    }
+                    .accent {
+                        color: #64B5F6;
+                    }
+                    .chart-container {
+                        flex-grow: 1;
+                        position: relative;
+                        height: 400px;
+                        margin-bottom: 30px;
+                    }
+                    .insights {
+                        display: flex;
+                        justify-content: space-between;
+                        gap: 20px;
+                    }
+                    .insight-box {
+                        flex: 1;
+                        background-color: rgba(100, 181, 246, 0.1);
+                        border-radius: 12px;
+                        padding: 20px;
+                        display: flex;
+                        align-items: center;
+                    }
+                    .insight-icon {
+                        color: #64B5F6;
+                        font-size: 32px;
+                        margin-right: 16px;
+                    }
+                    .insight-text {
+                        font-size: 18px;
+                        line-height: 1.4;
+                    }
+                    .highlight {
+                        font-weight: 600;
+                        color: #90CAF9;
+                    }
+                    .risk {
+                        font-weight: 600;
+                        color: #FF7043;
+                    }
+                </style>
+            </head>
+            <body>
+                <div class="slide">
+                    <div class="content">
+                        <h1 class="title">Digital Device Usage by <span class="accent">Age Group</span></h1>
+                        
+                        <div class="chart-container">
+                            <canvas id="ageGroupChart"></canvas>
+                        </div>
+                        
+                        <div class="insights">
+                            <div class="insight-box">
+                                <i class="material-icons insight-icon">warning</i>
+                                <div class="insight-text">
+                                    <span class="risk">Teens</span> at highest risk with 7.5 hours daily
+                                </div>
+                            </div>
+                            <div class="insight-box">
+                                <i class="material-icons insight-icon">child_care</i>
+                                <div class="insight-text">
+                                    <span class="highlight">Children</span> show fastest growth in usage
+                                </div>
+                            </div>
+                            <div class="insight-box">
+                                <i class="material-icons insight-icon">elderly</i>
+                                <div class="insight-text">
+                                    <span class="highlight">Seniors</span> usage up 45% since 2018
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <script>
+                    document.addEventListener('DOMContentLoaded', function() {
+                        const ctx = document.getElementById('ageGroupChart').getContext('2d');
+                        
+                        const chart = new Chart(ctx, {
+                            type: 'bar',
+                            data: {
+                                labels: ['Children (5-12)', 'Teens (13-17)', 'Young Adults (18-29)', 'Middle-aged (30-55)', 'Seniors (55+)'],
+                                datasets: [{
+                                    label: 'Average Daily Screen Time (hours)',
+                                    data: [4.2, 7.5, 6.8, 5.3, 3.9],
+                                    backgroundColor: [
+                                        'rgba(100, 181, 246, 0.7)',
+                                        'rgba(255, 112, 67, 0.7)',
+                                        'rgba(100, 181, 246, 0.7)',
+                                        'rgba(100, 181, 246, 0.7)',
+                                        'rgba(100, 181, 246, 0.7)'
+                                    ],
+                                    borderColor: [
+                                        '#64B5F6',
+                                        '#FF7043',
+                                        '#64B5F6',
+                                        '#64B5F6',
+                                        '#64B5F6'
+                                    ],
+                                    borderWidth: 2,
+                                    borderRadius: 8
+                                }]
+                            },
+                            options: {
+                                responsive: true,
+                                maintainAspectRatio: false,
+                                plugins: {
+                                    legend: {
+                                        display: false
+                                    },
+                                    tooltip: {
+                                        backgroundColor: 'rgba(13, 27, 42, 0.8)',
+                                        titleColor: '#ffffff',
+                                        bodyColor: '#ffffff',
+                                        titleFont: {
+                                            size: 16,
+                                            weight: 'bold'
+                                        },
+                                        bodyFont: {
+                                            size: 14
+                                        },
+                                        padding: 12,
+                                        displayColors: false,
+                                        callbacks: {
+                                            label: function(context) {
+                                                return context.parsed.y + ' hours per day';
+                                            }
+                                        }
+                                    }
+                                },
+                                scales: {
+                                    x: {
+                                        grid: {
+                                            display: false
+                                        },
+                                        ticks: {
+                                            color: '#90CAF9',
+                                            font: {
+                                                size: 14
+                                            }
+                                        }
+                                    },
+                                    y: {
+                                        beginAtZero: true,
+                                        grid: {
+                                            color: 'rgba(255, 255, 255, 0.1)'
+                                        },
+                                        ticks: {
+                                            color: '#90CAF9',
+                                            font: {
+                                                size: 14
+                                            },
+                                            callback: function(value) {
+                                                return value + 'h';
+                                            }
+                                        }
+                                    }
+                                }
+                            }
+                        });
+                    });
+                </script>
+            </body>
+            </html>`,
+            
+            // Page 7
+            `<!DOCTYPE html>
+            <html lang="en">
+            <head>
+                <meta charset="UTF-8">
+                <meta name="viewport" content="width=device-width, initial-scale=1.0">
+                <title>Physical Health Impacts</title>
+                <link href="https://fonts.googleapis.com/css2?family=Source+Sans+Pro:wght@300;400;600;700&display=swap" rel="stylesheet">
+                <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+                <style>
+                    * {
+                        margin: 0;
+                        padding: 0;
+                        box-sizing: border-box;
+                    }
+                    body {
+                        font-family: 'Source Sans Pro', sans-serif;
+                        color: #ffffff;
+                    }
+                    .slide {
+                        width: 1280px;
+                        min-height: 720px;
+                        position: relative;
+                        overflow: hidden;
+                        background-color: #0D1B2A;
+                        display: flex;
+                        flex-direction: column;
+                    }
+                    .content {
+                        flex-grow: 1;
+                        display: flex;
+                        padding: 60px 70px;
+                    }
+                    .left-content {
+                        flex: 1;
+                        display: flex;
+                        flex-direction: column;
+                        justify-content: center;
+                    }
+                    .right-content {
+                        flex: 1;
+                        display: flex;
+                        justify-content: center;
+                        align-items: center;
+                    }
+                    .title {
+                        font-size: 40px;
+                        font-weight: 700;
+                        margin-bottom: 40px;
+                        color: #ffffff;
+                    }
+                    .accent {
+                        color: #64B5F6;
+                    }
+                    .impact-list {
+                        list-style: none;
+                    }
+                    .impact-item {
+                        display: flex;
+                        align-items: flex-start;
+                        margin-bottom: 24px;
+                        font-size: 20px;
+                    }
+                    .impact-item i {
+                        color: #64B5F6;
+                        margin-right: 16px;
+                        font-size: 24px;
+                        flex-shrink: 0;
+                    }
+                    .impact-text {
+                        flex: 1;
+                    }
+                    .highlight {
+                        font-weight: 600;
+                        color: #90CAF9;
+                    }
+                    .image-container {
+                        width: 90%;
+                        height: 90%;
+                        border-radius: 12px;
+                        overflow: hidden;
+                        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+                    }
+                    .image-container img {
+                        width: 100%;
+                        height: 100%;
+                        object-fit: cover;
+                    }
+                </style>
+            </head>
+            <body>
+                <div class="slide">
+                    <div class="content">
+                        <div class="left-content">
+                            <h1 class="title">Physical <span class="accent">Health Impacts</span></h1>
+                            <ul class="impact-list">
+                                <li class="impact-item">
+                                    <i class="material-icons">visibility</i>
+                                    <span class="impact-text"><span class="highlight">Eye strain</span> — headaches, blurred vision, dry eyes</span>
+                                </li>
+                                <li class="impact-item">
+                                    <i class="material-icons">accessibility_new</i>
+                                    <span class="impact-text"><span class="highlight">Neck & shoulder pain</span> from poor posture</span>
+                                </li>
+                                <li class="impact-item">
+                                    <i class="material-icons">airline_seat_recline_normal</i>
+                                    <span class="impact-text"><span class="highlight">Back pain</span> and musculoskeletal problems</span>
+                                </li>
+                                <li class="impact-item">
+                                    <i class="material-icons">bedtime</i>
+                                    <span class="impact-text"><span class="highlight">Disrupted sleep</span> patterns and quality</span>
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="right-content">
+                            <div class="image-container">
+                                <img src="https://sfile.chatglm.cn/images-ppt/98287f4fc01a.jpg" alt="Person experiencing neck pain from computer use">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </body>
+            </html>`,
+            
+            // Page 8
+            `<!DOCTYPE html>
+            <html lang="en">
+            <head>
+                <meta charset="UTF-8">
+                <meta name="viewport" content="width=device-width, initial-scale=1.0">
+                <title>Mental Health Impacts</title>
+                <link href="https://fonts.googleapis.com/css2?family=Source+Sans+Pro:wght@300;400;600;700&display=swap" rel="stylesheet">
+                <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+                <style>
+                    * {
+                        margin: 0;
+                        padding: 0;
+                        box-sizing: border-box;
+                    }
+                    body {
+                        font-family: 'Source Sans Pro', sans-serif;
+                        color: #ffffff;
+                    }
+                    .slide {
+                        width: 1280px;
+                        min-height: 720px;
+                        position: relative;
+                        overflow: hidden;
+                        background-color: #0D1B2A;
+                        display: flex;
+                        flex-direction: column;
+                    }
+                    .content {
+                        flex-grow: 1;
+                        display: flex;
+                        padding: 60px 70px;
+                    }
+                    .left-content {
+                        flex: 1;
+                        display: flex;
+                        flex-direction: column;
+                        justify-content: center;
+                    }
+                    .right-content {
+                        flex: 1;
+                        display: flex;
+                        justify-content: center;
+                        align-items: center;
+                    }
+                    .title {
+                        font-size: 40px;
+                        font-weight: 700;
+                        margin-bottom: 40px;
+                        color: #ffffff;
+                    }
+                    .accent {
+                        color: #64B5F6;
+                    }
+                    .impact-list {
+                        list-style: none;
+                    }
+                    .impact-item {
+                        display: flex;
+                        align-items: flex-start;
+                        margin-bottom: 24px;
+                        font-size: 20px;
+                    }
+                    .impact-item i {
+                        color: #64B5F6;
+                        margin-right: 16px;
+                        font-size: 24px;
+                        flex-shrink: 0;
+                    }
+                    .impact-text {
+                        flex: 1;
+                    }
+                    .highlight {
+                        font-weight: 600;
+                        color: #90CAF9;
+                    }
+                    .stat-highlight {
+                        font-size: 28px;
+                        font-weight: 700;
+                        color: #FF7043;
+                        margin-right: 8px;
+                    }
+                    .visual-container {
+                        width: 90%;
+                        height: 90%;
+                        border-radius: 12px;
+                        overflow: hidden;
+                        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+                        background-color: rgba(100, 181, 246, 0.1);
+                        display: flex;
+                        flex-direction: column;
+                        justify-content: center;
+                        align-items: center;
+                        padding: 30px;
+                    }
+                    .brain-icon {
+                        font-size: 80px;
+                        color: #64B5F6;
+                        margin-bottom: 20px;
+                    }
+                    .stat-text {
+                        font-size: 22px;
+                        text-align: center;
+                        line-height: 1.4;
+                    }
+                </style>
+            </head>
+            <body>
+                <div class="slide">
+                    <div class="content">
+                        <div class="left-content">
+                            <h1 class="title">Mental <span class="accent">Health Impacts</span></h1>
+                            <ul class="impact-list">
+                                <li class="impact-item">
+                                    <i class="material-icons">sentiment_very_dissatisfied</i>
+                                    <span class="impact-text"><span class="highlight">Increased depression</span> and anxiety levels</span>
+                                </li>
+                                <li class="impact-item">
+                                    <i class="material-icons">mood_bad</i>
+                                    <span class="impact-text">Correlation with <span class="highlight">mood disorders</span></span>
+                                </li>
+                                <li class="impact-item">
+                                    <i class="material-icons">warning</i>
+                                    <span class="impact-text"><span class="stat-highlight">70%</span>higher risk of suicidal thoughts for teens with 5+ hours daily use</span>
+                                </li>
+                                <li class="impact-item">
+                                    <i class="material-icons">notifications_active</i>
+                                    <span class="impact-text">Constant notifications cause <span class="highlight">stress & burnout</span></span>
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="right-content">
+                            <div class="visual-container">
+                                <i class="material-icons brain-icon">psychology</i>
+                                <p class="stat-text">Digital overload rewires brain chemistry, affecting emotional regulation and mental well-being</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </body>
+            </html>`,
+            
+            // Page 9
+            `<!DOCTYPE html>
+            <html lang="en">
+            <head>
+                <meta charset="UTF-8">
+                <meta name="viewport" content="width=device-width, initial-scale=1.0">
+                <title>Digital Device Overuse in Children</title>
+                <link href="https://fonts.googleapis.com/css2?family=Source+Sans+Pro:wght@300;400;600;700&display=swap" rel="stylesheet">
+                <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+                <style>
+                    * {
+                        margin: 0;
+                        padding: 0;
+                        box-sizing: border-box;
+                    }
+                    body {
+                        font-family: 'Source Sans Pro', sans-serif;
+                        color: #ffffff;
+                    }
+                    .slide {
+                        width: 1280px;
+                        min-height: 720px;
+                        position: relative;
+                        overflow: hidden;
+                        background-color: #0D1B2A;
+                        display: flex;
+                        flex-direction: column;
+                    }
+                    .content {
+                        flex-grow: 1;
+                        display: flex;
+                        padding: 60px 70px;
+                    }
+                    .left-content {
+                        flex: 1;
+                        display: flex;
+                        flex-direction: column;
+                        justify-content: center;
+                    }
+                    .right-content {
+                        flex: 1;
+                        display: flex;
+                        justify-content: center;
+                        align-items: center;
+                    }
+                    .title {
+                        font-size: 40px;
+                        font-weight: 700;
+                        margin-bottom: 40px;
+                        color: #ffffff;
+                    }
+                    .accent {
+                        color: #64B5F6;
+                    }
+                    .impact-list {
+                        list-style: none;
+                    }
+                    .impact-item {
+                        display: flex;
+                        align-items: flex-start;
+                        margin-bottom: 24px;
+                        font-size: 20px;
+                    }
+                    .impact-item i {
+                        color: #64B5F6;
+                        margin-right: 16px;
+                        font-size: 24px;
+                        flex-shrink: 0;
+                    }
+                    .impact-text {
+                        flex: 1;
+                    }
+                    .highlight {
+                        font-weight: 600;
+                        color: #90CAF9;
+                    }
+                    .stat-highlight {
+                        font-size: 28px;
+                        font-weight: 700;
+                        color: #FF7043;
+                        margin-right: 8px;
+                    }
+                    .visual-container {
+                        width: 90%;
+                        height: 90%;
+                        border-radius: 12px;
+                        overflow: hidden;
+                        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+                        background-color: rgba(100, 181, 246, 0.1);
+                        display: flex;
+                        flex-direction: column;
+                        justify-content: center;
+                        align-items: center;
+                        padding: 30px;
+                    }
+                    .child-icon {
+                        font-size: 80px;
+                        color: #64B5F6;
+                        margin-bottom: 20px;
+                    }
+                    .stat-text {
+                        font-size: 22px;
+                        text-align: center;
+                        line-height: 1.4;
+                    }
+                </style>
+            </head>
+            <body>
+                <div class="slide">
+                    <div class="content">
+                        <div class="left-content">
+                            <h1 class="title">Digital Device Overuse in <span class="accent">Children</span></h1>
+                            <ul class="impact-list">
+                                <li class="impact-item">
+                                    <i class="material-icons">child_care</i>
+                                    <span class="impact-text"><span class="highlight">Developmental concerns</span> — delayed language & social skills</span>
+                                </li>
+                                <li class="impact-item">
+                                    <i class="material-icons">school</i>
+                                    <span class="impact-text">Effects on <span class="highlight">learning & attention</span> in school</span>
+                                </li>
+                                <li class="impact-item">
+                                    <i class="material-icons">timer</i>
+                                    <span class="impact-text"><span class="stat-highlight">7+ hours</span> daily screen time for many children</span>
+                                </li>
+                                <li class="impact-item">
+                                    <i class="material-icons">family_restroom</i>
+                                    <span class="impact-text"><span class="highlight">Parental guidance</span> essential for healthy habits</span>
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="right-content">
+                            <div class="visual-container">
+                                <i class="material-icons child-icon">toys</i>
+                                <p class="stat-text">Children's brains are more vulnerable to digital overuse during critical developmental periods</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </body>
+            </html>`,
+            
+            // Page 10
+            `<!DOCTYPE html>
+            <html lang="en">
+            <head>
+                <meta charset="UTF-8">
+                <meta name="viewport" content="width=device-width, initial-scale=1.0">
+                <title>Cognitive Development Impacts</title>
+                <link href="https://fonts.googleapis.com/css2?family=Source+Sans+Pro:wght@300;400;600;700&display=swap" rel="stylesheet">
+                <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+                <style>
+                    * {
+                        margin: 0;
+                        padding: 0;
+                        box-sizing: border-box;
+                    }
+                    body {
+                        font-family: 'Source Sans Pro', sans-serif;
+                        color: #ffffff;
+                    }
+                    .slide {
+                        width: 1280px;
+                        min-height: 720px;
+                        position: relative;
+                        overflow: hidden;
+                        background-color: #0D1B2A;
+                        display: flex;
+                        flex-direction: column;
+                    }
+                    .content {
+                        flex-grow: 1;
+                        display: flex;
+                        padding: 60px 70px;
+                    }
+                    .left-content {
+                        flex: 1;
+                        display: flex;
+                        flex-direction: column;
+                        justify-content: center;
+                    }
+                    .right-content {
+                        flex: 1;
+                        display: flex;
+                        justify-content: center;
+                        align-items: center;
+                    }
+                    .title {
+                        font-size: 40px;
+                        font-weight: 700;
+                        margin-bottom: 40px;
+                        color: #ffffff;
+                    }
+                    .accent {
+                        color: #64B5F6;
+                    }
+                    .impact-list {
+                        list-style: none;
+                    }
+                    .impact-item {
+                        display: flex;
+                        align-items: flex-start;
+                        margin-bottom: 24px;
+                        font-size: 20px;
+                    }
+                    .impact-item i {
+                        color: #64B5F6;
+                        margin-right: 16px;
+                        font-size: 24px;
+                        flex-shrink: 0;
+                    }
+                    .impact-text {
+                        flex: 1;
+                    }
+                    .highlight {
+                        font-weight: 600;
+                        color: #90CAF9;
+                    }
+                    .warning-box {
+                        background-color: rgba(255, 112, 67, 0.15);
+                        border-left: 4px solid #FF7043;
+                        padding: 16px;
+                        border-radius: 8px;
+                        margin-top: 30px;
+                    }
+                    .warning-title {
+                        display: flex;
+                        align-items: center;
+                        font-weight: 600;
+                        color: #FF7043;
+                        margin-bottom: 8px;
+                        font-size: 18px;
+                    }
+                    .warning-title i {
+                        margin-right: 8px;
+                    }
+                    .warning-text {
+                        font-size: 16px;
+                        line-height: 1.4;
+                    }
+                    .visual-container {
+                        width: 90%;
+                        height: 90%;
+                        border-radius: 12px;
+                        overflow: hidden;
+                        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+                        background-color: rgba(100, 181, 246, 0.1);
+                        display: flex;
+                        flex-direction: column;
+                        justify-content: center;
+                        align-items: center;
+                        padding: 30px;
+                    }
+                    .brain-icon {
+                        font-size: 80px;
+                        color: #64B5F6;
+                        margin-bottom: 20px;
+                    }
+                    .stat-text {
+                        font-size: 22px;
+                        text-align: center;
+                        line-height: 1.4;
+                    }
+                </style>
+            </head>
+            <body>
+                <div class="slide">
+                    <div class="content">
+                        <div class="left-content">
+                            <h1 class="title">Cognitive <span class="accent">Development Impacts</span></h1>
+                            <ul class="impact-list">
+                                <li class="impact-item">
+                                    <i class="material-icons">timer</i>
+                                    <span class="impact-text"><span class="highlight">Reduced attention span</span> and focus</span>
+                                </li>
+                                <li class="impact-item">
+                                    <i class="material-icons">brush</i>
+                                    <span class="impact-text"><span class="highlight">Decreased creativity</span> and imagination</span>
+                                </li>
+                                <li class="impact-item">
+                                    <i class="material-icons">extension</i>
+                                    <span class="impact-text"><span class="highlight">Limited problem-solving</span> abilities</span>
+                                </li>
+                                <li class="impact-item">
+                                    <i class="material-icons">videogame_asset</i>
+                                    <span class="impact-text">Risk of <span class="highlight">technology addiction</span> (gaming disorder)</span>
+                                </li>
+                            </ul>
+                            <div class="warning-box">
+                                <div class="warning-title">
+                                    <i class="material-icons">priority_high</i>
+                                    <span>Particularly concerning for children and adolescents</span>
+                                </div>
+                                <p class="warning-text">Critical developmental periods are most vulnerable to digital overuse effects</p>
+                            </div>
+                        </div>
+                        <div class="right-content">
+                            <div class="visual-container">
+                                <i class="material-icons brain-icon">psychology</i>
+                                <p class="stat-text">Excessive screen time alters brain development pathways, affecting executive functions and cognitive processing</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </body>
+            </html>`,
+            
+            // Page 11
+            `<!DOCTYPE html>
+            <html lang="en">
+            <head>
+                <meta charset="UTF-8">
+                <meta name="viewport" content="width=device-width, initial-scale=1.0">
+                <title>The Social Media Effect</title>
+                <link href="https://fonts.googleapis.com/css2?family=Source+Sans+Pro:wght@300;400;600;700&display=swap" rel="stylesheet">
+                <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+                <style>
+                    * {
+                        margin: 0;
+                        padding: 0;
+                        box-sizing: border-box;
+                    }
+                    body {
+                        font-family: 'Source Sans Pro', sans-serif;
+                        color: #ffffff;
+                    }
+                    .slide {
+                        width: 1280px;
+                        min-height: 720px;
+                        position: relative;
+                        overflow: hidden;
+                        background-color: #0D1B2A;
+                        display: flex;
+                        flex-direction: column;
+                    }
+                    .content {
+                        flex-grow: 1;
+                        display: flex;
+                        padding: 60px 70px;
+                    }
+                    .left-content {
+                        flex: 1;
+                        display: flex;
+                        flex-direction: column;
+                        justify-content: center;
+                    }
+                    .right-content {
+                        flex: 1;
+                        display: flex;
+                        justify-content: center;
+                        align-items: center;
+                    }
+                    .title {
+                        font-size: 40px;
+                        font-weight: 700;
+                        margin-bottom: 40px;
+                        color: #ffffff;
+                    }
+                    .accent {
+                        color: #64B5F6;
+                    }
+                    .effect-list {
+                        list-style: none;
+                    }
+                    .effect-item {
+                        display: flex;
+                        align-items: flex-start;
+                        margin-bottom: 24px;
+                        font-size: 20px;
+                    }
+                    .effect-item i {
+                        color: #64B5F6;
+                        margin-right: 16px;
+                        font-size: 24px;
+                        flex-shrink: 0;
+                    }
+                    .effect-text {
+                        flex: 1;
+                    }
+                    .highlight {
+                        font-weight: 600;
+                        color: #90CAF9;
+                    }
+                    .stat-highlight {
+                        font-size: 28px;
+                        font-weight: 700;
+                        color: #FF7043;
+                        margin-right: 8px;
+                    }
+                    .visual-container {
+                        width: 90%;
+                        height: 90%;
+                        border-radius: 12px;
+                        overflow: hidden;
+                        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+                        background-color: rgba(100, 181, 246, 0.1);
+                        display: flex;
+                        flex-direction: column;
+                        justify-content: center;
+                        align-items: center;
+                        padding: 30px;
+                    }
+                    .social-icon {
+                        font-size: 80px;
+                        color: #64B5F6;
+                        margin-bottom: 20px;
+                    }
+                    .stat-text {
+                        font-size: 22px;
+                        text-align: center;
+                        line-height: 1.4;
+                    }
+                </style>
+            </head>
+            <body>
+                <div class="slide">
+                    <div class="content">
+                        <div class="left-content">
+                            <h1 class="title">The <span class="accent">Social Media Effect</span></h1>
+                            <ul class="effect-list">
+                                <li class="effect-item">
+                                    <i class="material-icons">psychology</i>
+                                    <span class="effect-text"><span class="highlight">Dopamine-driven reward cycles</span> create addiction</span>
+                                </li>
+                                <li class="effect-item">
+                                    <i class="material-icons">compare</i>
+                                    <span class="effect-text"><span class="highlight">Comparison culture</span> impacts self-esteem</span>
+                                </li>
+                                <li class="effect-item">
+                                    <i class="material-icons">groups</i>
+                                    <span class="effect-text"><span class="stat-highlight">3+ hours</span> daily average social media use</span>
+                                </li>
+                                <li class="effect-item">
+                                    <i class="material-icons">design_services</i>
+                                    <span class="effect-text">Platform design <span class="highlight">encourages prolonged engagement</span></span>
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="right-content">
+                            <div class="visual-container">
+                                <i class="material-icons social-icon">thumb_up</i>
+                                <p class="stat-text">Social media platforms are engineered to keep users scrolling through psychological triggers and algorithms</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </body>
+            </html>`,
+            
+            // Page 12
+            `<!DOCTYPE html>
+            <html lang="en">
+            <head>
+                <meta charset="UTF-8">
+                <meta name="viewport" content="width=device-width, initial-scale=1.0">
+                <title>Screen Time and Health Correlation</title>
+                <link href="https://fonts.googleapis.com/css2?family=Source+Sans+Pro:wght@300;400;600;700&display=swap" rel="stylesheet">
+                <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+                <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+                <style>
+                    * {
+                        margin: 0;
+                        padding: 0;
+                        box-sizing: border-box;
+                    }
+                    body {
+                        font-family: 'Source Sans Pro', sans-serif;
+                        color: #ffffff;
+                    }
+                    .slide {
+                        width: 1280px;
+                        min-height: 720px;
+                        position: relative;
+                        overflow: hidden;
+                        background-color: #0D1B2A;
+                        display: flex;
+                        flex-direction: column;
+                    }
+                    .content {
+                        flex-grow: 1;
+                        display: flex;
+                        flex-direction: column;
+                        padding: 60px 70px;
+                    }
+                    .title {
+                        font-size: 40px;
+                        font-weight: 700;
+                        margin-bottom: 30px;
+                        color: #ffffff;
+                    }
+                    .accent {
+                        color: #64B5F6;
+                    }
+                    .chart-container {
+                        flex-grow: 1;
+                        position: relative;
+                        height: 400px;
+                        margin-bottom: 30px;
+                    }
+                    .insights {
+                        display: flex;
+                        justify-content: space-between;
+                        gap: 20px;
+                    }
+                    .insight-box {
+                        flex: 1;
+                        background-color: rgba(100, 181, 246, 0.1);
+                        border-radius: 12px;
+                        padding: 20px;
+                        display: flex;
+                        align-items: center;
+                    }
+                    .insight-icon {
+                        color: #64B5F6;
+                        font-size: 32px;
+                        margin-right: 16px;
+                    }
+                    .insight-text {
+                        font-size: 18px;
+                        line-height: 1.4;
+                    }
+                    .highlight {
+                        font-weight: 600;
+                        color: #90CAF9;
+                    }
+                    .risk {
+                        font-weight: 600;
+                        color: #FF7043;
+                    }
+                </style>
+            </head>
+            <body>
+                <div class="slide">
+                    <div class="content">
+                        <h1 class="title">Screen Time and <span class="accent">Health Correlation</span></h1>
+                        
+                        <div class="chart-container">
+                            <canvas id="healthCorrelationChart"></canvas>
+                        </div>
+                        
+                        <div class="insights">
+                            <div class="insight-box">
+                                <i class="material-icons insight-icon">trending_up</i>
+                                <div class="insight-text">
+                                    <span class="risk">Strong correlation</span> between screen time and health issues
+                                </div>
+                            </div>
+                            <div class="insight-box">
+                                <i class="material-icons insight-icon">warning</i>
+                                <div class="insight-text">
+                                    <span class="highlight">Sleep disruption</span> shows steepest increase after 4 hours
+                                </div>
+                            </div>
+                            <div class="insight-box">
+                                <i class="material-icons insight-icon">psychology</i>
+                                <div class="insight-text">
+                                    <span class="highlight">Mental health</span> impacts accelerate after 6 hours daily
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <script>
+                    document.addEventListener('DOMContentLoaded', function() {
+                        const ctx = document.getElementById('healthCorrelationChart').getContext('2d');
+                        
+                        const chart = new Chart(ctx, {
+                            type: 'scatter',
+                            data: {
+                                datasets: [
+                                    {
+                                        label: 'Eye Strain',
+                                        data: [
+                                            {x: 1, y: 10}, {x: 2, y: 15}, {x: 3, y: 25}, {x: 4, y: 35}, 
+                                            {x: 5, y: 45}, {x: 6, y: 55}, {x: 7, y: 65}, {x: 8, y: 75}
+                                        ],
+                                        backgroundColor: 'rgba(100, 181, 246, 0.7)',
+                                        borderColor: '#64B5F6',
+                                        pointRadius: 6,
+                                        pointHoverRadius: 8
+                                    },
+                                    {
+                                        label: 'Sleep Problems',
+                                        data: [
+                                            {x: 1, y: 5}, {x: 2, y: 12}, {x: 3, y: 20}, {x: 4, y: 35}, 
+                                            {x: 5, y: 50}, {x: 6, y: 65}, {x: 7, y: 75}, {x: 8, y: 85}
+                                        ],
+                                        backgroundColor: 'rgba(144, 202, 249, 0.7)',
+                                        borderColor: '#90CAF9',
+                                        pointRadius: 6,
+                                        pointHoverRadius: 8
+                                    },
+                                    {
+                                        label: 'Depression',
+                                        data: [
+                                            {x: 1, y: 8}, {x: 2, y: 10}, {x: 3, y: 15}, {x: 4, y: 25}, 
+                                            {x: 5, y: 40}, {x: 6, y: 60}, {x: 7, y: 75}, {x: 8, y: 85}
+                                        ],
+                                        backgroundColor: 'rgba(255, 112, 67, 0.7)',
+                                        borderColor: '#FF7043',
+                                        pointRadius: 6,
+                                        pointHoverRadius: 8
+                                    },
+                                    {
+                                        label: 'Anxiety',
+                                        data: [
+                                            {x: 1, y: 10}, {x: 2, y: 15}, {x: 3, y: 20}, {x: 4, y: 30}, 
+                                            {x: 5, y: 45}, {x: 6, y: 60}, {x: 7, y: 70}, {x: 8, y: 80}
+                                        ],
+                                        backgroundColor: 'rgba(255, 167, 38, 0.7)',
+                                        borderColor: '#FFA726',
+                                        pointRadius: 6,
+                                        pointHoverRadius: 8
+                                    },
+                                    {
+                                        label: 'Neck Pain',
+                                        data: [
+                                            {x: 1, y: 12}, {x: 2, y: 20}, {x: 3, y: 30}, {x: 4, y: 40}, 
+                                            {x: 5, y: 50}, {x: 6, y: 60}, {x: 7, y: 70}, {x: 8, y: 80}
+                                        ],
+                                        backgroundColor: 'rgba(129, 199, 132, 0.7)',
+                                        borderColor: '#81C784',
+                                        pointRadius: 6,
+                                        pointHoverRadius: 8
+                                    }
+                                ]
+                            },
+                            options: {
+                                responsive: true,
+                                maintainAspectRatio: false,
+                                plugins: {
+                                    legend: {
+                                        position: 'top',
+                                        labels: {
+                                            color: '#ffffff',
+                                            font: {
+                                                size: 14
+                                            },
+                                            padding: 20
+                                        }
+                                    },
+                                    tooltip: {
+                                        backgroundColor: 'rgba(13, 27, 42, 0.8)',
+                                        titleColor: '#ffffff',
+                                        bodyColor: '#ffffff',
+                                        titleFont: {
+                                            size: 16,
+                                            weight: 'bold'
+                                        },
+                                        bodyFont: {
+                                            size: 14
+                                        },
+                                        padding: 12,
+                                        callbacks: {
+                                            label: function(context) {
+                                                return `${context.dataset.label}: ${context.parsed.y}% risk at ${context.parsed.x} hours`;
+                                            }
+                                        }
+                                    }
+                                },
+                                scales: {
+                                    x: {
+                                        title: {
+                                            display: true,
+                                            text: 'Hours of Daily Screen Time',
+                                            color: '#90CAF9',
+                                            font: {
+                                                size: 16,
+                                                weight: 'bold'
+                                            }
+                                        },
+                                        grid: {
+                                            color: 'rgba(255, 255, 255, 0.1)'
+                                        },
+                                        ticks: {
+                                            color: '#90CAF9',
+                                            font: {
+                                                size: 14
+                                            }
+                                        }
+                                    },
+                                    y: {
+                                        title: {
+                                            display: true,
+                                            text: 'Health Issue Risk (%)',
+                                            color: '#90CAF9',
+                                            font: {
+                                                size: 16,
+                                                weight: 'bold'
+                                            }
+                                        },
+                                        beginAtZero: true,
+                                        max: 100,
+                                        grid: {
+                                            color: 'rgba(255, 255, 255, 0.1)'
+                                        },
+                                        ticks: {
+                                            color: '#90CAF9',
+                                            font: {
+                                                size: 14
+                                            },
+                                            callback: function(value) {
+                                                return value + '%';
+                                            }
+                                        }
+                                    }
+                                }
+                            }
+                        });
+                    });
+                </script>
+            </body>
+            </html>`,
+            
+            // Page 13
+            `<!DOCTYPE html>
+            <html lang="en">
+            <head>
+                <meta charset="UTF-8">
+                <meta name="viewport" content="width=device-width, initial-scale=1.0">
+                <title>Impact on Social Relationships</title>
+                <link href="https://fonts.googleapis.com/css2?family=Source+Sans+Pro:wght@300;400;600;700&display=swap" rel="stylesheet">
+                <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+                <style>
+                    * {
+                        margin: 0;
+                        padding: 0;
+                        box-sizing: border-box;
+                    }
+                    body {
+                        font-family: 'Source Sans Pro', sans-serif;
+                        color: #ffffff;
+                    }
+                    .slide {
+                        width: 1280px;
+                        min-height: 720px;
+                        position: relative;
+                        overflow: hidden;
+                        background-color: #0D1B2A;
+                        display: flex;
+                        flex-direction: column;
+                    }
+                    .content {
+                        flex-grow: 1;
+                        display: flex;
+                        padding: 60px 70px;
+                    }
+                    .left-content {
+                        flex: 1;
+                        display: flex;
+                        flex-direction: column;
+                        justify-content: center;
+                    }
+                    .right-content {
+                        flex: 1;
+                        display: flex;
+                        justify-content: center;
+                        align-items: center;
+                    }
+                    .title {
+                        font-size: 40px;
+                        font-weight: 700;
+                        margin-bottom: 40px;
+                        color: #ffffff;
+                    }
+                    .accent {
+                        color: #64B5F6;
+                    }
+                    .impact-list {
+                        list-style: none;
+                    }
+                    .impact-item {
+                        display: flex;
+                        align-items: flex-start;
+                        margin-bottom: 24px;
+                        font-size: 20px;
+                    }
+                    .impact-item i {
+                        color: #64B5F6;
+                        margin-right: 16px;
+                        font-size: 24px;
+                        flex-shrink: 0;
+                    }
+                    .impact-text {
+                        flex: 1;
+                    }
+                    .highlight {
+                        font-weight: 600;
+                        color: #90CAF9;
+                    }
+                    .stat-highlight {
+                        font-size: 28px;
+                        font-weight: 700;
+                        color: #FF7043;
+                        margin-right: 8px;
+                    }
+                    .visual-container {
+                        width: 90%;
+                        height: 90%;
+                        border-radius: 12px;
+                        overflow: hidden;
+                        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+                        background-color: rgba(100, 181, 246, 0.1);
+                        display: flex;
+                        flex-direction: column;
+                        justify-content: center;
+                        align-items: center;
+                        padding: 30px;
+                    }
+                    .people-icon {
+                        font-size: 80px;
+                        color: #64B5F6;
+                        margin-bottom: 20px;
+                    }
+                    .stat-text {
+                        font-size: 22px;
+                        text-align: center;
+                        line-height: 1.4;
+                    }
+                </style>
+            </head>
+            <body>
+                <div class="slide">
+                    <div class="content">
+                        <div class="left-content">
+                            <h1 class="title">Impact on <span class="accent">Social Relationships</span></h1>
+                            <ul class="impact-list">
+                                <li class="impact-item">
+                                    <i class="material-icons">person_off</i>
+                                    <span class="impact-text"><span class="highlight">Limited face-to-face interaction</span> leads to social isolation</span>
+                                </li>
+                                <li class="impact-item">
+                                    <i class="material-icons">groups</i>
+                                    <span class="impact-text"><span class="stat-highlight">33%</span>of teens socialize more online than in person</span>
+                                </li>
+                                <li class="impact-item">
+                                    <i class="material-icons">smartphone</i>
+                                    <span class="impact-text"><span class="stat-highlight">52%</span>of teens sit silently on phones with friends</span>
+                                </li>
+                                <li class="impact-item">
+                                    <i class="material-icons">forum</i>
+                                    <span class="impact-text">Digital communication lacks <span class="highlight">depth of in-person connection</span></span>
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="right-content">
+                            <div class="visual-container">
+                                <i class="material-icons people-icon">diversity_3</i>
+                                <p class="stat-text">Technology connects us globally while disconnecting us locally</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </body>
+            </html>`,
+            
+            // Page 14
+            `<!DOCTYPE html>
+            <html lang="en">
+            <head>
+                <meta charset="UTF-8">
+                <meta name="viewport" content="width=device-width, initial-scale=1.0">
+                <title>Productivity and Focus</title>
+                <link href="https://fonts.googleapis.com/css2?family=Source+Sans+Pro:wght@300;400;600;700&display=swap" rel="stylesheet">
+                <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+                <style>
+                    * {
+                        margin: 0;
+                        padding: 0;
+                        box-sizing: border-box;
+                    }
+                    body {
+                        font-family: 'Source Sans Pro', sans-serif;
+                        color: #ffffff;
+                    }
+                    .slide {
+                        width: 1280px;
+                        min-height: 720px;
+                        position: relative;
+                        overflow: hidden;
+                        background-color: #0D1B2A;
+                        display: flex;
+                        flex-direction: column;
+                    }
+                    .content {
+                        flex-grow: 1;
+                        display: flex;
+                        padding: 60px 70px;
+                    }
+                    .left-content {
+                        flex: 1;
+                        display: flex;
+                        flex-direction: column;
+                        justify-content: center;
+                    }
+                    .right-content {
+                        flex: 1;
+                        display: flex;
+                        justify-content: center;
+                        align-items: center;
+                    }
+                    .title {
+                        font-size: 40px;
+                        font-weight: 700;
+                        margin-bottom: 40px;
+                        color: #ffffff;
+                    }
+                    .accent {
+                        color: #64B5F6;
+                    }
+                    .productivity-list {
+                        list-style: none;
+                    }
+                    .productivity-item {
+                        display: flex;
+                        align-items: flex-start;
+                        margin-bottom: 24px;
+                        font-size: 20px;
+                    }
+                    .productivity-item i {
+                        color: #64B5F6;
+                        margin-right: 16px;
+                        font-size: 24px;
+                        flex-shrink: 0;
+                    }
+                    .productivity-text {
+                        flex: 1;
+                    }
+                    .highlight {
+                        font-weight: 600;
+                        color: #90CAF9;
+                    }
+                    .stat-highlight {
+                        font-size: 28px;
+                        font-weight: 700;
+                        color: #FF7043;
+                        margin-right: 8px;
+                    }
+                    .visual-container {
+                        width: 90%;
+                        height: 90%;
+                        border-radius: 12px;
+                        overflow: hidden;
+                        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+                        background-color: rgba(100, 181, 246, 0.1);
+                        display: flex;
+                        flex-direction: column;
+                        justify-content: center;
+                        align-items: center;
+                        padding: 30px;
+                    }
+                    .focus-icon {
+                        font-size: 80px;
+                        color: #64B5F6;
+                        margin-bottom: 20px;
+                    }
+                    .stat-text {
+                        font-size: 22px;
+                        text-align: center;
+                        line-height: 1.4;
+                    }
+                </style>
+            </head>
+            <body>
+                <div class="slide">
+                    <div class="content">
+                        <div class="left-content">
+                            <h1 class="title">Productivity and <span class="accent">Focus</span></h1>
+                            <ul class="productivity-list">
+                                <li class="productivity-item">
+                                    <i class="material-icons">notifications_active</i>
+                                    <span class="productivity-text"><span class="highlight">Attention fragmentation</span> from constant notifications</span>
+                                </li>
+                                <li class="productivity-item">
+                                    <i class="material-icons">swap_horiz</i>
+                                    <span class="productivity-text">The <span class="highlight">myth of multitasking</span> — 40% productivity loss</span>
+                                </li>
+                                <li class="productivity-item">
+                                    <i class="material-icons">timer</i>
+                                    <span class="productivity-text"><span class="stat-highlight">2.1 hours</span> daily lost to digital distractions</span>
+                                </li>
+                                <li class="productivity-item">
+                                    <i class="material-icons">psychology</i>
+                                    <span class="productivity-text"><span class="highlight">Deep work</span> requires uninterrupted focus periods</span>
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="right-content">
+                            <div class="visual-container">
+                                <i class="material-icons focus-icon">center_focus_strong</i>
+                                <p class="stat-text">Every interruption costs 23 minutes to regain full concentration</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </body>
+            </html>`,
+            
+            // Page 15
+            `<!DOCTYPE html>
+            <html lang="en">
+            <head>
+                <meta charset="UTF-8">
+                <meta name="viewport" content="width=device-width, initial-scale=1.0">
+                <title>Impact on Sleep</title>
+                <link href="https://fonts.googleapis.com/css2?family=Source+Sans+Pro:wght@300;400;600;700&display=swap" rel="stylesheet">
+                <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+                <style>
+                    * {
+                        margin: 0;
+                        padding: 0;
+                        box-sizing: border-box;
+                    }
+                    body {
+                        font-family: 'Source Sans Pro', sans-serif;
+                        color: #ffffff;
+                    }
+                    .slide {
+                        width: 1280px;
+                        min-height: 720px;
+                        position: relative;
+                        overflow: hidden;
+                        background-color: #0D1B2A;
+                        display: flex;
+                        flex-direction: column;
+                    }
+                    .content {
+                        flex-grow: 1;
+                        display: flex;
+                        padding: 60px 70px;
+                    }
+                    .left-content {
+                        flex: 1;
+                        display: flex;
+                        flex-direction: column;
+                        justify-content: center;
+                    }
+                    .right-content {
+                        flex: 1;
+                        display: flex;
+                        justify-content: center;
+                        align-items: center;
+                    }
+                    .title {
+                        font-size: 40px;
+                        font-weight: 700;
+                        margin-bottom: 40px;
+                        color: #ffffff;
+                    }
+                    .accent {
+                        color: #64B5F6;
+                    }
+                    .impact-list {
+                        list-style: none;
+                    }
+                    .impact-item {
+                        display: flex;
+                        align-items: flex-start;
+                        margin-bottom: 24px;
+                        font-size: 20px;
+                    }
+                    .impact-item i {
+                        color: #64B5F6;
+                        margin-right: 16px;
+                        font-size: 24px;
+                        flex-shrink: 0;
+                    }
+                    .impact-text {
+                        flex: 1;
+                    }
+                    .highlight {
+                        font-weight: 600;
+                        color: #90CAF9;
+                    }
+                    .stat-highlight {
+                        font-size: 28px;
+                        font-weight: 700;
+                        color: #FF7043;
+                        margin-right: 8px;
+                    }
+                    .visual-container {
+                        width: 90%;
+                        height: 90%;
+                        border-radius: 12px;
+                        overflow: hidden;
+                        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+                        background-color: rgba(100, 181, 246, 0.1);
+                        display: flex;
+                        flex-direction: column;
+                        justify-content: center;
+                        align-items: center;
+                        padding: 30px;
+                    }
+                    .sleep-icon {
+                        font-size: 80px;
+                        color: #64B5F6;
+                        margin-bottom: 20px;
+                    }
+                    .stat-text {
+                        font-size: 22px;
+                        text-align: center;
+                        line-height: 1.4;
+                    }
+                </style>
+            </head>
+            <body>
+                <div class="slide">
+                    <div class="content">
+                        <div class="left-content">
+                            <h1 class="title">Impact on <span class="accent">Sleep</span></h1>
+                            <ul class="impact-list">
+                                <li class="impact-item">
+                                    <i class="material-icons">nightlight</i>
+                                    <span class="impact-text"><span class="highlight">Blue light</span> disrupts melatonin production</span>
+                                </li>
+                                <li class="impact-item">
+                                    <i class="material-icons">smartphone</i>
+                                    <span class="impact-text"><span class="stat-highlight">67%</span>of teens lose sleep due to phone use</span>
+                                </li>
+                                <li class="impact-item">
+                                    <i class="material-icons">healing</i>
+                                    <span class="impact-text">Poor sleep affects <span class="highlight">health & cognitive function</span></span>
+                                </li>
+                                <li class="impact-item">
+                                    <i class="material-icons">mood_bad</i>
+                                    <span class="impact-text">Sleep deprivation linked to <span class="highlight">depression & anxiety</span></span>
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="right-content">
+                            <div class="visual-container">
+                                <i class="material-icons sleep-icon">bedtime</i>
+                                <p class="stat-text">Digital devices before bed can delay sleep onset by 30+ minutes and reduce REM sleep quality</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </body>
+            </html>`,
+            
+            // Page 16
+            `<!DOCTYPE html>
+            <html lang="en">
+            <head>
+                <meta charset="UTF-8">
+                <meta name="viewport" content="width=device-width, initial-scale=1.0">
+                <title>What is Digital Wellness?</title>
+                <link href="https://fonts.googleapis.com/css2?family=Source+Sans+Pro:wght@300;400;600;700&display=swap" rel="stylesheet">
+                <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+                <style>
+                    * {
+                        margin: 0;
+                        padding: 0;
+                        box-sizing: border-box;
+                    }
+                    body {
+                        font-family: 'Source Sans Pro', sans-serif;
+                        color: #ffffff;
+                    }
+                    .slide {
+                        width: 1280px;
+                        min-height: 720px;
+                        position: relative;
+                        overflow: hidden;
+                        background-color: #0D1B2A;
+                        display: flex;
+                        flex-direction: column;
+                    }
+                    .content {
+                        flex-grow: 1;
+                        display: flex;
+                        padding: 60px 70px;
+                    }
+                    .left-content {
+                        flex: 1;
+                        display: flex;
+                        flex-direction: column;
+                        justify-content: center;
+                    }
+                    .right-content {
+                        flex: 1;
+                        display: flex;
+                        justify-content: center;
+                        align-items: center;
+                    }
+                    .title {
+                        font-size: 40px;
+                        font-weight: 700;
+                        margin-bottom: 40px;
+                        color: #ffffff;
+                    }
+                    .accent {
+                        color: #64B5F6;
+                    }
+                    .definition-box {
+                        background-color: rgba(100, 181, 246, 0.15);
+                        border-radius: 12px;
+                        padding: 24px;
+                        margin-bottom: 30px;
+                        border-left: 4px solid #64B5F6;
+                    }
+                    .definition-text {
+                        font-size: 22px;
+                        line-height: 1.4;
+                        font-style: italic;
+                    }
+                    .wellness-list {
+                        list-style: none;
+                    }
+                    .wellness-item {
+                        display: flex;
+                        align-items: flex-start;
+                        margin-bottom: 24px;
+                        font-size: 20px;
+                    }
+                    .wellness-item i {
+                        color: #64B5F6;
+                        margin-right: 16px;
+                        font-size: 24px;
+                        flex-shrink: 0;
+                    }
+                    .wellness-text {
+                        flex: 1;
+                    }
+                    .highlight {
+                        font-weight: 600;
+                        color: #90CAF9;
+                    }
+                    .visual-container {
+                        width: 90%;
+                        height: 90%;
+                        border-radius: 12px;
+                        overflow: hidden;
+                        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+                        background-color: rgba(100, 181, 246, 0.1);
+                        display: flex;
+                        flex-direction: column;
+                        justify-content: center;
+                        align-items: center;
+                        padding: 30px;
+                    }
+                    .balance-icon {
+                        font-size: 80px;
+                        color: #64B5F6;
+                        margin-bottom: 20px;
+                    }
+                    .stat-text {
+                        font-size: 22px;
+                        text-align: center;
+                        line-height: 1.4;
+                    }
+                </style>
+            </head>
+            <body>
+                <div class="slide">
+                    <div class="content">
+                        <div class="left-content">
+                            <h1 class="title">What is <span class="accent">Digital Wellness</span>?</h1>
+                            <div class="definition-box">
+                                <p class="definition-text">"The <span class="highlight">intentional use</span> of technology to enhance well-being rather than detract from it."</p>
+                            </div>
+                            <ul class="wellness-list">
+                                <li class="wellness-item">
+                                    <i class="material-icons">trending_up</i>
+                                    <span class="wellness-text">Fostering <span class="highlight">healthy digital habits</span></span>
+                                </li>
+                                <li class="wellness-item">
+                                    <i class="material-icons">fence</i>
+                                    <span class="wellness-text">Setting <span class="highlight">boundaries</span> with technology</span>
+                                </li>
+                                <li class="wellness-item">
+                                    <i class="material-icons">favorite</i>
+                                    <span class="wellness-text">Leveraging tech tools to support <span class="highlight">mental, physical & emotional health</span></span>
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="right-content">
+                            <div class="visual-container">
+                                <i class="material-icons balance-icon">balance</i>
+                                <p class="stat-text">Digital wellness isn't about eliminating technology, but finding the right balance between online and offline life</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </body>
+            </html>`,
+            
+            // Page 17
+            `<!DOCTYPE html>
+            <html lang="en">
+            <head>
+                <meta charset="UTF-8">
+                <meta name="viewport" content="width=device-width, initial-scale=1.0">
+                <title>Mindful Technology Use</title>
+                <link href="https://fonts.googleapis.com/css2?family=Source+Sans+Pro:wght@300;400;600;700&display=swap" rel="stylesheet">
+                <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+                <style>
+                    * {
+                        margin: 0;
+                        padding: 0;
+                        box-sizing: border-box;
+                    }
+                    body {
+                        font-family: 'Source Sans Pro', sans-serif;
+                        color: #ffffff;
+                    }
+                    .slide {
+                        width: 1280px;
+                        min-height: 720px;
+                        position: relative;
+                        overflow: hidden;
+                        background-color: #0D1B2A;
+                        display: flex;
+                        flex-direction: column;
+                    }
+                    .content {
+                        flex-grow: 1;
+                        display: flex;
+                        padding: 60px 70px;
+                    }
+                    .left-content {
+                        flex: 1;
+                        display: flex;
+                        flex-direction: column;
+                        justify-content: center;
+                    }
+                    .right-content {
+                        flex: 1;
+                        display: flex;
+                        justify-content: center;
+                        align-items: center;
+                    }
+                    .title {
+                        font-size: 40px;
+                        font-weight: 700;
+                        margin-bottom: 40px;
+                        color: #ffffff;
+                    }
+                    .accent {
+                        color: #64B5F6;
+                    }
+                    .strategy-list {
+                        list-style: none;
+                    }
+                    .strategy-item {
+                        display: flex;
+                        align-items: flex-start;
+                        margin-bottom: 24px;
+                        font-size: 20px;
+                    }
+                    .strategy-item i {
+                        color: #64B5F6;
+                        margin-right: 16px;
+                        font-size: 24px;
+                        flex-shrink: 0;
+                    }
+                    .strategy-text {
+                        flex: 1;
+                    }
+                    .highlight {
+                        font-weight: 600;
+                        color: #90CAF9;
+                    }
+                    .visual-container {
+                        width: 90%;
+                        height: 90%;
+                        border-radius: 12px;
+                        overflow: hidden;
+                        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+                        background-color: rgba(100, 181, 246, 0.1);
+                        display: flex;
+                        flex-direction: column;
+                        justify-content: center;
+                        align-items: center;
+                        padding: 30px;
+                    }
+                    .mindful-icon {
+                        font-size: 80px;
+                        color: #64B5F6;
+                        margin-bottom: 20px;
+                    }
+                    .stat-text {
+                        font-size: 22px;
+                        text-align: center;
+                        line-height: 1.4;
+                    }
+                </style>
+            </head>
+            <body>
+                <div class="slide">
+                    <div class="content">
+                        <div class="left-content">
+                            <h1 class="title">Mindful <span class="accent">Technology Use</span></h1>
+                            <ul class="strategy-list">
+                                <li class="strategy-item">
+                                    <i class="material-icons">schedule</i>
+                                    <span class="strategy-text"><span class="highlight">Screen-time management</span> using built-in phone features</span>
+                                </li>
+                                <li class="strategy-item">
+                                    <i class="material-icons">power_settings_new</i>
+                                    <span class="strategy-text"><span class="highlight">Digital detox techniques</span> — regular breaks from devices</span>
+                                </li>
+                                <li class="strategy-item">
+                                    <i class="material-icons">notifications_off</i>
+                                    <span class="strategy-text"><span class="highlight">Notification control</span> to reduce interruptions</span>
+                                </li>
+                                <li class="strategy-item">
+                                    <i class="material-icons">restaurant</i>
+                                    <span class="strategy-text">Creating <span class="highlight">healthier boundaries</span> — no phones during meals</span>
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="right-content">
+                            <div class="visual-container">
+                                <i class="material-icons mindful-icon">self_improvement</i>
+                                <p class="stat-text">Mindful technology use transforms devices from distractions into tools that enhance your life</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </body>
+            </html>`,
+            
+            // Page 18
+            `<!DOCTYPE html>
+            <html lang="en">
+            <head>
+                <meta charset="UTF-8">
+                <meta name="viewport" content="width=device-width, initial-scale=1.0">
+                <title>Effectiveness of Digital Wellness Interventions</title>
+                <link href="https://fonts.googleapis.com/css2?family=Source+Sans+Pro:wght@300;400;600;700&display=swap" rel="stylesheet">
+                <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+                <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+                <style>
+                    * {
+                        margin: 0;
+                        padding: 0;
+                        box-sizing: border-box;
+                    }
+                    body {
+                        font-family: 'Source Sans Pro', sans-serif;
+                        color: #ffffff;
+                    }
+                    .slide {
+                        width: 1280px;
+                        min-height: 720px;
+                        position: relative;
+                        overflow: hidden;
+                        background-color: #0D1B2A;
+                        display: flex;
+                        flex-direction: column;
+                    }
+                    .content {
+                        flex-grow: 1;
+                        display: flex;
+                        flex-direction: column;
+                        padding: 60px 70px;
+                    }
+                    .title {
+                        font-size: 40px;
+                        font-weight: 700;
+                        margin-bottom: 30px;
+                        color: #ffffff;
+                    }
+                    .accent {
+                        color: #64B5F6;
+                    }
+                    .chart-container {
+                        flex-grow: 1;
+                        position: relative;
+                        height: 400px;
+                        margin-bottom: 30px;
+                    }
+                    .insights {
+                        display: flex;
+                        justify-content: space-between;
+                        gap: 20px;
+                    }
+                    .insight-box {
+                        flex: 1;
+                        background-color: rgba(100, 181, 246, 0.1);
+                        border-radius: 12px;
+                        padding: 20px;
+                        display: flex;
+                        align-items: center;
+                    }
+                    .insight-icon {
+                        color: #64B5F6;
+                        font-size: 32px;
+                        margin-right: 16px;
+                    }
+                    .insight-text {
+                        font-size: 18px;
+                        line-height: 1.4;
+                    }
+                    .highlight {
+                        font-weight: 600;
+                        color: #90CAF9;
+                    }
+                    .success {
+                        font-weight: 600;
+                        color: #81C784;
+                    }
+                </style>
+            </head>
+            <body>
+                <div class="slide">
+                    <div class="content">
+                        <h1 class="title">Effectiveness of <span class="accent">Digital Wellness Interventions</span></h1>
+                        
+                        <div class="chart-container">
+                            <canvas id="interventionChart"></canvas>
+                        </div>
+                        
+                        <div class="insights">
+                            <div class="insight-box">
+                                <i class="material-icons insight-icon">psychology</i>
+                                <div class="insight-text">
+                                    <span class="success">Mindful use</span> shows highest overall success rate
+                                </div>
+                            </div>
+                            <div class="insight-box">
+                                <i class="material-icons insight-icon">timer</i>
+                                <div class="insight-text">
+                                    <span class="highlight">Combined approaches</span> most effective for long-term change
+                                </div>
+                            </div>
+                            <div class="insight-box">
+                                <i class="material-icons insight-icon">trending_up</i>
+                                <div class="insight-text">
+                                    <span class="highlight">Consistency</span> more important than intervention type
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <script>
+                    document.addEventListener('DOMContentLoaded', function() {
+                        const ctx = document.getElementById('interventionChart').getContext('2d');
+                        
+                        const chart = new Chart(ctx, {
+                            type: 'bar',
+                            data: {
+                                labels: ['Screen Time Apps', 'Digital Detox Programs', 'Ergonomic Solutions', 'Mindful Technology Use', 'Combined Approach'],
+                                datasets: [
+                                    {
+                                        label: 'Reduced Eye Strain',
+                                        data: [65, 55, 85, 70, 80],
+                                        backgroundColor: 'rgba(100, 181, 246, 0.7)',
+                                        borderColor: '#64B5F6',
+                                        borderWidth: 1
+                                    },
+                                    {
+                                        label: 'Improved Sleep',
+                                        data: [55, 75, 40, 80, 85],
+                                        backgroundColor: 'rgba(144, 202, 249, 0.7)',
+                                        borderColor: '#90CAF9',
+                                        borderWidth: 1
+                                    },
+                                    {
+                                        label: 'Reduced Neck Pain',
+                                        data: [45, 50, 90, 60, 75],
+                                        backgroundColor: 'rgba(129, 199, 132, 0.7)',
+                                        borderColor: '#81C784',
+                                        borderWidth: 1
+                                    },
+                                    {
+                                        label: 'Better Mental Health',
+                                        data: [50, 70, 35, 85, 90],
+                                        backgroundColor: 'rgba(255, 112, 67, 0.7)',
+                                        borderColor: '#FF7043',
+                                        borderWidth: 1
+                                    }
+                                ]
+                            },
+                            options: {
+                                responsive: true,
+                                maintainAspectRatio: false,
+                                plugins: {
+                                    legend: {
+                                        position: 'top',
+                                        labels: {
+                                            color: '#ffffff',
+                                            font: {
+                                                size: 14
+                                            },
+                                            padding: 15
+                                        }
+                                    },
+                                    tooltip: {
+                                        backgroundColor: 'rgba(13, 27, 42, 0.8)',
+                                        titleColor: '#ffffff',
+                                        bodyColor: '#ffffff',
+                                        titleFont: {
+                                            size: 16,
+                                            weight: 'bold'
+                                        },
+                                        bodyFont: {
+                                            size: 14
+                                        },
+                                        padding: 12,
+                                        callbacks: {
+                                            label: function(context) {
+                                                return `${context.dataset.label}: ${context.parsed.y}% effectiveness`;
+                                            }
+                                        }
+                                    }
+                                },
+                                scales: {
+                                    x: {
+                                        grid: {
+                                            display: false
+                                        },
+                                        ticks: {
+                                            color: '#90CAF9',
+                                            font: {
+                                                size: 14
+                                            }
+                                        }
+                                    },
+                                    y: {
+                                        beginAtZero: true,
+                                        max: 100,
+                                        grid: {
+                                            color: 'rgba(255, 255, 255, 0.1)'
+                                        },
+                                        ticks: {
+                                            color: '#90CAF9',
+                                            font: {
+                                                size: 14
+                                            },
+                                            callback: function(value) {
+                                                return value + '%';
+                                            }
+                                        }
+                                    }
+                                }
+                            }
+                        });
+                    });
+                </script>
+            </body>
+            </html>`,
+            
+            // Page 19
+            `<!DOCTYPE html>
+            <html lang="en">
+            <head>
+                <meta charset="UTF-8">
+                <meta name="viewport" content="width=device-width, initial-scale=1.0">
+                <title>Creating Tech-Free Zones</title>
+                <link href="https://fonts.googleapis.com/css2?family=Source+Sans+Pro:wght@300;400;600;700&display=swap" rel="stylesheet">
+                <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+                <style>
+                    * {
+                        margin: 0;
+                        padding: 0;
+                        box-sizing: border-box;
+                    }
+                    body {
+                        font-family: 'Source Sans Pro', sans-serif;
+                        color: #ffffff;
+                    }
+                    .slide {
+                        width: 1280px;
+                        min-height: 720px;
+                        position: relative;
+                        overflow: hidden;
+                        background-color: #0D1B2A;
+                        display: flex;
+                        flex-direction: column;
+                    }
+                    .content {
+                        flex-grow: 1;
+                        display: flex;
+                        padding: 60px 70px;
+                    }
+                    .left-content {
+                        flex: 1;
+                        display: flex;
+                        flex-direction: column;
+                        justify-content: center;
+                    }
+                    .right-content {
+                        flex: 1;
+                        display: flex;
+                        justify-content: center;
+                        align-items: center;
+                    }
+                    .title {
+                        font-size: 40px;
+                        font-weight: 700;
+                        margin-bottom: 40px;
+                        color: #ffffff;
+                    }
+                    .accent {
+                        color: #64B5F6;
+                    }
+                    .zone-list {
+                        list-style: none;
+                    }
+                    .zone-item {
+                        display: flex;
+                        align-items: flex-start;
+                        margin-bottom: 24px;
+                        font-size: 20px;
+                    }
+                    .zone-item i {
+                        color: #64B5F6;
+                        margin-right: 16px;
+                        font-size: 24px;
+                        flex-shrink: 0;
+                    }
+                    .zone-text {
+                        flex: 1;
+                    }
+                    .highlight {
+                        font-weight: 600;
+                        color: #90CAF9;
+                    }
+                    .image-container {
+                        width: 90%;
+                        height: 90%;
+                        border-radius: 12px;
+                        overflow: hidden;
+                        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+                    }
+                    .image-container img {
+                        width: 100%;
+                        height: 100%;
+                        object-fit: cover;
+                    }
+                </style>
+            </head>
+            <body>
+                <div class="slide">
+                    <div class="content">
+                        <div class="left-content">
+                            <h1 class="title">Creating <span class="accent">Tech-Free Zones</span></h1>
+                            <ul class="zone-list">
+                                <li class="zone-item">
+                                    <i class="material-icons">home</i>
+                                    <span class="zone-text">Designate <span class="highlight">specific areas</span> in the home as device-free</span>
+                                </li>
+                                <li class="zone-item">
+                                    <i class="material-icons">schedule</i>
+                                    <span class="zone-text">Implement <span class="highlight">tech-free times</span> (e.g., first hour of the day)</span>
+                                </li>
+                                <li class="zone-item">
+                                    <i class="material-icons">groups</i>
+                                    <span class="zone-text">Encourage <span class="highlight">face-to-face interactions</span> during breaks</span>
+                                </li>
+                                <li class="zone-item">
+                                    <i class="material-icons">psychology</i>
+                                    <span class="zone-text">Disconnecting improves <span class="highlight">focus & reduces screen fatigue</span></span>
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="right-content">
+                            <div class="image-container">
+                                <img src="https://sfile.chatglm.cn/images-ppt/5e2f09edf2cc.jpg" alt="Person reading a book without digital devices">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </body>
+            </html>`,
+            
+            // Page 20
+            `<!DOCTYPE html>
+            <html lang="en">
+            <head>
+                <meta charset="UTF-8">
+                <meta name="viewport" content="width=device-width, initial-scale=1.0">
+                <title>Digital Detox Success Stories</title>
+                <link href="https://fonts.googleapis.com/css2?family=Source+Sans+Pro:wght@300;400;600;700&display=swap" rel="stylesheet">
+                <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+                <style>
+                    * {
+                        margin: 0;
+                        padding: 0;
+                        box-sizing: border-box;
+                    }
+                    body {
+                        font-family: 'Source Sans Pro', sans-serif;
+                        color: #ffffff;
+                    }
+                    .slide {
+                        width: 1280px;
+                        min-height: 720px;
+                        position: relative;
+                        overflow: hidden;
+                        background-color: #0D1B2A;
+                        display: flex;
+                        flex-direction: column;
+                    }
+                    .content {
+                        flex-grow: 1;
+                        display: flex;
+                        padding: 60px 70px;
+                    }
+                    .left-content {
+                        flex: 1;
+                        display: flex;
+                        flex-direction: column;
+                        justify-content: center;
+                    }
+                    .right-content {
+                        flex: 1;
+                        display: flex;
+                        justify-content: center;
+                        align-items: center;
+                    }
+                    .title {
+                        font-size: 40px;
+                        font-weight: 700;
+                        margin-bottom: 40px;
+                        color: #ffffff;
+                    }
+                    .accent {
+                        color: #64B5F6;
+                    }
+                    .story-list {
+                        list-style: none;
+                    }
+                    .story-item {
+                        display: flex;
+                        align-items: flex-start;
+                        margin-bottom: 24px;
+                        font-size: 20px;
+                    }
+                    .story-item i {
+                        color: #64B5F6;
+                        margin-right: 16px;
+                        font-size: 24px;
+                        flex-shrink: 0;
+                    }
+                    .story-text {
+                        flex: 1;
+                    }
+                    .highlight {
+                        font-weight: 600;
+                        color: #90CAF9;
+                    }
+                    .stat-highlight {
+                        font-size: 28px;
+                        font-weight: 700;
+                        color: #FF7043;
+                        margin-right: 8px;
+                    }
+                    .visual-container {
+                        width: 90%;
+                        height: 90%;
+                        border-radius: 12px;
+                        overflow: hidden;
+                        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+                        background-color: rgba(100, 181, 246, 0.1);
+                        display: flex;
+                        flex-direction: column;
+                        justify-content: center;
+                        align-items: center;
+                        padding: 30px;
+                    }
+                    .success-icon {
+                        font-size: 80px;
+                        color: #64B5F6;
+                        margin-bottom: 20px;
+                    }
+                    .stat-text {
+                        font-size: 22px;
+                        text-align: center;
+                        line-height: 1.4;
+                    }
+                </style>
+            </head>
+            <body>
+                <div class="slide">
+                    <div class="content">
+                        <div class="left-content">
+                            <h1 class="title">Digital Detox <span class="accent">Success Stories</span></h1>
+                            <ul class="story-list">
+                                <li class="story-item">
+                                    <i class="material-icons">person</i>
+                                    <span class="story-text"><span class="highlight">Sarah, 28</span> — Reduced screen time by 60%, gained 2 hours of sleep daily</span>
+                                </li>
+                                <li class="story-item">
+                                    <i class="material-icons">family_restroom</i>
+                                    <span class="story-text"><span class="highlight">The Johnsons</span> — Implemented tech-free dinners, improved family communication</span>
+                                </li>
+                                <li class="story-item">
+                                    <i class="material-icons">school</i>
+                                    <span class="story-text"><span class="highlight">Mark, student</span> — Phone-free study sessions, GPA increased by 15%</span>
+                                </li>
+                                <li class="story-item">
+                                    <i class="material-icons">work</i>
+                                    <span class="story-text"><span class="highlight">Tech company</span> — No-email Fridays, 30% productivity boost</span>
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="right-content">
+                            <div class="visual-container">
+                                <i class="material-icons success-icon">emoji_events</i>
+                                <p class="stat-text">People who successfully reduce screen time report <span class="highlight">40% better mental health</span> and <span class="highlight">35% improved relationships</span></p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </body>
+            </html>`,
+            
+            // Page 21
+            `<!DOCTYPE html>
+            <html lang="en">
+            <head>
+                <meta charset="UTF-8">
+                <meta name="viewport" content="width=device-width, initial-scale=1.0">
+                <title>Ergonomic Solutions</title>
+                <link href="https://fonts.googleapis.com/css2?family=Source+Sans+Pro:wght@300;400;600;700&display=swap" rel="stylesheet">
+                <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+                <style>
+                    * {
+                        margin: 0;
+                        padding: 0;
+                        box-sizing: border-box;
+                    }
+                    body {
+                        font-family: 'Source Sans Pro', sans-serif;
+                        color: #ffffff;
+                    }
+                    .slide {
+                        width: 1280px;
+                        min-height: 720px;
+                        position: relative;
+                        overflow: hidden;
+                        background-color: #0D1B2A;
+                        display: flex;
+                        flex-direction: column;
+                    }
+                    .content {
+                        flex-grow: 1;
+                        display: flex;
+                        padding: 60px 70px;
+                    }
+                    .left-content {
+                        flex: 1;
+                        display: flex;
+                        flex-direction: column;
+                        justify-content: center;
+                    }
+                    .right-content {
+                        flex: 1;
+                        display: flex;
+                        justify-content: center;
+                        align-items: center;
+                    }
+                    .title {
+                        font-size: 40px;
+                        font-weight: 700;
+                        margin-bottom: 40px;
+                        color: #ffffff;
+                    }
+                    .accent {
+                        color: #64B5F6;
+                    }
+                    .solution-list {
+                        list-style: none;
+                    }
+                    .solution-item {
+                        display: flex;
+                        align-items: flex-start;
+                        margin-bottom: 24px;
+                        font-size: 20px;
+                    }
+                    .solution-item i {
+                        color: #64B5F6;
+                        margin-right: 16px;
+                        font-size: 24px;
+                        flex-shrink: 0;
+                    }
+                    .solution-text {
+                        flex: 1;
+                    }
+                    .highlight {
+                        font-weight: 600;
+                        color: #90CAF9;
+                    }
+                    .visual-container {
+                        width: 90%;
+                        height: 90%;
+                        border-radius: 12px;
+                        overflow: hidden;
+                        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+                        background-color: rgba(100, 181, 246, 0.1);
+                        display: flex;
+                        flex-direction: column;
+                        justify-content: center;
+                        align-items: center;
+                        padding: 30px;
+                    }
+                    .rule-highlight {
+                        font-size: 64px;
+                        font-weight: 700;
+                        color: #64B5F6;
+                        margin-bottom: 20px;
+                        line-height: 1;
+                    }
+                    .rule-text {
+                        font-size: 22px;
+                        text-align: center;
+                        line-height: 1.4;
+                    }
+                </style>
+            </head>
+            <body>
+                <div class="slide">
+                    <div class="content">
+                        <div class="left-content">
+                            <h1 class="title">Ergonomic <span class="accent">Solutions</span></h1>
+                            <ul class="solution-list">
+                                <li class="solution-item">
+                                    <i class="material-icons">accessibility_new</i>
+                                    <span class="solution-text"><span class="highlight">Proper posture</span> when using devices</span>
+                                </li>
+                                <li class="solution-item">
+                                    <i class="material-icons">visibility</i>
+                                    <span class="solution-text"><span class="highlight">20-20-20 rule</span> — every 20 minutes, look 20 feet away for 20 seconds</span>
+                                </li>
+                                <li class="solution-item">
+                                    <i class="material-icons">desk</i>
+                                    <span class="solution-text"><span class="highlight">Workstation adjustments</span> to prevent chronic discomfort</span>
+                                </li>
+                                <li class="solution-item">
+                                    <i class="material-icons">directions_walk</i>
+                                    <span class="solution-text">Regular <span class="highlight">movement breaks</span> to counteract sedentary behavior</span>
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="right-content">
+                            <div class="visual-container">
+                                <div class="rule-highlight">20-20-20</div>
+                                <p class="rule-text">Simple eye exercise that reduces digital eye strain by 50% and improves focus</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </body>
+            </html>`,
+            
+            // Page 22
+            `<!DOCTYPE html>
+            <html lang="en">
+            <head>
+                <meta charset="UTF-8">
+                <meta name="viewport" content="width=device-width, initial-scale=1.0">
+                <title>Resources and Support</title>
+                <link href="https://fonts.googleapis.com/css2?family=Source+Sans+Pro:wght@300;400;600;700&display=swap" rel="stylesheet">
+                <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+                <style>
+                    * {
+                        margin: 0;
+                        padding: 0;
+                        box-sizing: border-box;
+                    }
+                    body {
+                        font-family: 'Source Sans Pro', sans-serif;
+                        color: #ffffff;
+                    }
+                    .slide {
+                        width: 1280px;
+                        min-height: 720px;
+                        position: relative;
+                        overflow: hidden;
+                        background-color: #0D1B2A;
+                        display: flex;
+                        flex-direction: column;
+                    }
+                    .content {
+                        flex-grow: 1;
+                        display: flex;
+                        padding: 60px 70px;
+                    }
+                    .left-content {
+                        flex: 1;
+                        display: flex;
+                        flex-direction: column;
+                        justify-content: center;
+                    }
+                    .right-content {
+                        flex: 1;
+                        display: flex;
+                        justify-content: center;
+                        align-items: center;
+                    }
+                    .title {
+                        font-size: 40px;
+                        font-weight: 700;
+                        margin-bottom: 40px;
+                        color: #ffffff;
+                    }
+                    .accent {
+                        color: #64B5F6;
+                    }
+                    .resource-list {
+                        list-style: none;
+                    }
+                    .resource-item {
+                        display: flex;
+                        align-items: flex-start;
+                        margin-bottom: 24px;
+                        font-size: 20px;
+                    }
+                    .resource-item i {
+                        color: #64B5F6;
+                        margin-right: 16px;
+                        font-size: 24px;
+                        flex-shrink: 0;
+                    }
+                    .resource-text {
+                        flex: 1;
+                    }
+                    .highlight {
+                        font-weight: 600;
+                        color: #90CAF9;
+                    }
+                    .visual-container {
+                        width: 90%;
+                        height: 90%;
+                        border-radius: 12px;
+                        overflow: hidden;
+                        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+                        background-color: rgba(100, 181, 246, 0.1);
+                        display: flex;
+                        flex-direction: column;
+                        justify-content: center;
+                        align-items: center;
+                        padding: 30px;
+                    }
+                    .resource-icon {
+                        font-size: 80px;
+                        color: #64B5F6;
+                        margin-bottom: 20px;
+                    }
+                    .stat-text {
+                        font-size: 22px;
+                        text-align: center;
+                        line-height: 1.4;
+                    }
+                </style>
+            </head>
+            <body>
+                <div class="slide">
+                    <div class="content">
+                        <div class="left-content">
+                            <h1 class="title">Resources and <span class="accent">Support</span></h1>
+                            <ul class="resource-list">
+                                <li class="resource-item">
+                                    <i class="material-icons">apps</i>
+                                    <span class="resource-text"><span class="highlight">Screen time apps</span> — Moment, Forest, Freedom</span>
+                                </li>
+                                <li class="resource-item">
+                                    <i class="material-icons">psychology</i>
+                                    <span class="resource-text"><span class="highlight">Professional help</span> — Tech addiction specialists</span>
+                                </li>
+                                <li class="resource-item">
+                                    <i class="material-icons">groups</i>
+                                    <span class="resource-text"><span class="highlight">Support groups</span> — Digital Detox communities</span>
+                                </li>
+                                <li class="resource-item">
+                                    <i class="material-icons">menu_book</i>
+                                    <span class="resource-text"><span class="highlight">Recommended reading</span> — "Digital Minimalism", "How to Break Up With Your Phone"</span>
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="right-content">
+                            <div class="visual-container">
+                                <i class="material-icons resource-icon">support</i>
+                                <p class="stat-text">Finding the right support system is crucial for long-term digital wellness success</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </body>
+            </html>`,
+            
+            // Page 23
+            `<!DOCTYPE html>
+            <html lang="en">
+            <head>
+                <meta charset="UTF-8">
+                <meta name="viewport" content="width=device-width, initial-scale=1.0">
+                <title>Building a Culture of Digital Well-Being</title>
+                <link href="https://fonts.googleapis.com/css2?family=Source+Sans+Pro:wght@300;400;600;700&display=swap" rel="stylesheet">
+                <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+                <style>
+                    * {
+                        margin: 0;
+                        padding: 0;
+                        box-sizing: border-box;
+                    }
+                    body {
+                        font-family: 'Source Sans Pro', sans-serif;
+                        color: #ffffff;
+                    }
+                    .slide {
+                        width: 1280px;
+                        min-height: 720px;
+                        position: relative;
+                        overflow: hidden;
+                        background-color: #0D1B2A;
+                        display: flex;
+                        flex-direction: column;
+                    }
+                    .content {
+                        flex-grow: 1;
+                        display: flex;
+                        padding: 60px 70px;
+                    }
+                    .left-content {
+                        flex: 1;
+                        display: flex;
+                        flex-direction: column;
+                        justify-content: center;
+                    }
+                    .right-content {
+                        flex: 1;
+                        display: flex;
+                        justify-content: center;
+                        align-items: center;
+                    }
+                    .title {
+                        font-size: 40px;
+                        font-weight: 700;
+                        margin-bottom: 40px;
+                        color: #ffffff;
+                    }
+                    .accent {
+                        color: #64B5F6;
+                    }
+                    .culture-list {
+                        list-style: none;
+                    }
+                    .culture-item {
+                        display: flex;
+                        align-items: flex-start;
+                        margin-bottom: 24px;
+                        font-size: 20px;
+                    }
+                    .culture-item i {
+                        color: #64B5F6;
+                        margin-right: 16px;
+                        font-size: 24px;
+                        flex-shrink: 0;
+                    }
+                    .culture-text {
+                        flex: 1;
+                    }
+                    .highlight {
+                        font-weight: 600;
+                        color: #90CAF9;
+                    }
+                    .visual-container {
+                        width: 90%;
+                        height: 90%;
+                        border-radius: 12px;
+                        overflow: hidden;
+                        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+                        background-color: rgba(100, 181, 246, 0.1);
+                        display: flex;
+                        flex-direction: column;
+                        justify-content: center;
+                        align-items: center;
+                        padding: 30px;
+                    }
+                    .culture-icon {
+                        font-size: 80px;
+                        color: #64B5F6;
+                        margin-bottom: 20px;
+                    }
+                    .stat-text {
+                        font-size: 22px;
+                        text-align: center;
+                        line-height: 1.4;
+                    }
+                </style>
+            </head>
+            <body>
+                <div class="slide">
+                    <div class="content">
+                        <div class="left-content">
+                            <h1 class="title">Building a <span class="accent">Culture of Digital Well-Being</span></h1>
+                            <ul class="culture-list">
+                                <li class="culture-item">
+                                    <i class="material-icons">emoji_people</i>
+                                    <span class="culture-text"><span class="highlight">Lead by example</span> with healthy digital behaviors</span>
+                                </li>
+                                <li class="culture-item">
+                                    <i class="material-icons">free_breakfast</i>
+                                    <span class="culture-text">Encourage <span class="highlight">regular breaks</span> from technology</span>
+                                </li>
+                                <li class="culture-item">
+                                    <i class="material-icons">forum</i>
+                                    <span class="culture-text">Foster <span class="highlight">open conversations</span> about work-life balance</span>
+                                </li>
+                                <li class="culture-item">
+                                    <i class="material-icons">policy</i>
+                                    <span class="culture-text">Implement <span class="highlight">organizational policies</span> for healthy tech use</span>
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="right-content">
+                            <div class="visual-container">
+                                <i class="material-icons culture-icon">diversity_3</i>
+                                <p class="stat-text">A culture of digital well-being transforms individual habits into collective success</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </body>
+            </html>`,
+            
+            // Page 24
+            `<!DOCTYPE html>
+            <html lang="en">
+            <head>
+                <meta charset="UTF-8">
+                <meta name="viewport" content="width=device-width, initial-scale=1.0">
+                <title>Key Takeaways</title>
+                <link href="https://fonts.googleapis.com/css2?family=Source+Sans+Pro:wght@300;400;600;700&display=swap" rel="stylesheet">
+                <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+                <style>
+                    * {
+                        margin: 0;
+                        padding: 0;
+                        box-sizing: border-box;
+                    }
+                    body {
+                        font-family: 'Source Sans Pro', sans-serif;
+                        color: #ffffff;
+                    }
+                    .slide {
+                        width: 1280px;
+                        min-height: 720px;
+                        position: relative;
+                        overflow: hidden;
+                        background-color: #0D1B2A;
+                        display: flex;
+                        flex-direction: column;
+                    }
+                    .content {
+                        flex-grow: 1;
+                        display: flex;
+                        padding: 60px 70px;
+                    }
+                    .left-content {
+                        flex: 1;
+                        display: flex;
+                        flex-direction: column;
+                        justify-content: center;
+                    }
+                    .right-content {
+                        flex: 1;
+                        display: flex;
+                        justify-content: center;
+                        align-items: center;
+                    }
+                    .title {
+                        font-size: 40px;
+                        font-weight: 700;
+                        margin-bottom: 40px;
+                        color: #ffffff;
+                    }
+                    .accent {
+                        color: #64B5F6;
+                    }
+                    .takeaway-list {
+                        list-style: none;
+                    }
+                    .takeaway-item {
+                        display: flex;
+                        align-items: flex-start;
+                        margin-bottom: 24px;
+                        font-size: 20px;
+                    }
+                    .takeaway-item i {
+                        color: #64B5F6;
+                        margin-right: 16px;
+                        font-size: 24px;
+                        flex-shrink: 0;
+                    }
+                    .takeaway-text {
+                        flex: 1;
+                    }
+                    .highlight {
+                        font-weight: 600;
+                        color: #90CAF9;
+                    }
+                    .visual-container {
+                        width: 90%;
+                        height: 90%;
+                        border-radius: 12px;
+                        overflow: hidden;
+                        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+                        background-color: rgba(100, 181, 246, 0.1);
+                        display: flex;
+                        flex-direction: column;
+                        justify-content: center;
+                        align-items: center;
+                        padding: 30px;
+                    }
+                    .summary-icon {
+                        font-size: 80px;
+                        color: #64B5F6;
+                        margin-bottom: 20px;
+                    }
+                    .stat-text {
+                        font-size: 22px;
+                        text-align: center;
+                        line-height: 1.4;
+                    }
+                </style>
+            </head>
+            <body>
+                <div class="slide">
+                    <div class="content">
+                        <div class="left-content">
+                            <h1 class="title">Key <span class="accent">Takeaways</span></h1>
+                            <ul class="takeaway-list">
+                                <li class="takeaway-item">
+                                    <i class="material-icons">warning</i>
+                                    <span class="takeaway-text">Digital overuse is a <span class="highlight">growing concern</span> with significant impacts</span>
+                                </li>
+                                <li class="takeaway-item">
+                                    <i class="material-icons">psychology</i>
+                                    <span class="takeaway-text"><span class="highlight">Physical, mental & social</span> health effects are well-documented</span>
+                                </li>
+                                <li class="takeaway-item">
+                                    <i class="material-icons">lightbulb</i>
+                                    <span class="takeaway-text"><span class="highlight">Awareness & mindful use</span> are key to finding balance</span>
+                                </li>
+                                <li class="takeaway-item">
+                                    <i class="material-icons">settings</i>
+                                    <span class="takeaway-text">Technology should <span class="highlight">enhance life</span>, not dominate it</span>
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="right-content">
+                            <div class="visual-container">
+                                <i class="material-icons summary-icon">insights</i>
+                                <p class="stat-text">Small, consistent changes in digital habits lead to significant improvements in overall well-being</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </body>
+            </html>`,
+            
+            // Page 25
+            `<!DOCTYPE html>
+            <html lang="en">
+            <head>
+                <meta charset="UTF-8">
+                <meta name="viewport" content="width=device-width, initial-scale=1.0">
+                <title>Any Questions?</title>
+                <link href="https://fonts.googleapis.com/css2?family=Source+Sans+Pro:wght@300;400;600;700&display=swap" rel="stylesheet">
+                <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+                <style>
+                    * {
+                        margin: 0;
+                        padding: 0;
+                        box-sizing: border-box;
+                    }
+                    body {
+                        font-family: 'Source Sans Pro', sans-serif;
+                        color: #ffffff;
+                    }
+                    .slide {
+                        width: 1280px;
+                        min-height: 720px;
+                        position: relative;
+                        overflow: hidden;
+                        background-color: #0D1B2A;
+                        display: flex;
+                        flex-direction: column;
+                    }
+                    .content {
+                        flex-grow: 1;
+                        display: flex;
+                        flex-direction: column;
+                        justify-content: center;
+                        align-items: center;
+                        padding: 60px 70px;
+                    }
+                    .title {
+                        font-size: 60px;
+                        font-weight: 700;
+                        margin-bottom: 40px;
+                        color: #ffffff;
+                        text-align: center;
+                    }
+                    .accent {
+                        color: #64B5F6;
+                    }
+                    .icon-container {
+                        margin-bottom: 40px;
+                    }
+                    .question-icon {
+                        font-size: 120px;
+                        color: #64B5F6;
+                        animation: pulse 2s infinite ease-in-out;
+                    }
+                    @keyframes pulse {
+                        0% { transform: scale(1); opacity: 1; }
+                        50% { transform: scale(1.05); opacity: 0.9; }
+                        100% { transform: scale(1); opacity: 1; }
+                    }
+                    .contact-info {
+                        font-size: 20px;
+                        color: #90CAF9;
+                        margin-top: 40px;
+                        text-align: center;
+                    }
+                    .contact-item {
+                        display: flex;
+                        align-items: center;
+                        justify-content: center;
+                        margin-top: 10px;
+                    }
+                    .contact-item i {
+                        margin-right: 10px;
+                        font-size: 24px;
+                    }
+                </style>
+            </head>
+            <body>
+                <div class="slide">
+                    <div class="content">
+                        <div class="icon-container">
+                            <i class="material-icons question-icon">help_outline</i>
+                        </div>
+                        <h1 class="title">Any <span class="accent">Questions</span>?</h1>
+                        <div class="contact-info">
+                            <div class="contact-item">
+                                <i class="material-icons">person</i>
+                                <span>Made by Pravav Karthick</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </body>
+            </html>`
+        ];
+
+        // Initialize presentation
         let currentSlide = 0;
-        const totalSlides = 25;
+        const totalSlides = slides.length;
         const slideContainer = document.getElementById('slideContainer');
         const slideThumbnails = document.getElementById('slideThumbnails');
         const prevBtn = document.getElementById('prevBtn');
@@ -280,163 +3961,40 @@
         const fullscreenBtn = document.getElementById('fullscreenBtn');
         const thumbnailToggle = document.getElementById('thumbnailToggle');
 
-        // Function to create slides and thumbnails
+        // Create slides and thumbnails
         function initializeSlides() {
             // Create main slides
-            for (let i = 1; i <= totalSlides; i++) {
+            slides.forEach((slideContent, index) => {
                 const slideElement = document.createElement('div');
                 slideElement.className = 'slide';
-                slideElement.id = `slide-${i-1}`;
-                
-                // Load slide content based on slide number
-                loadSlideContent(slideElement, i);
-                
+                slideElement.id = `slide-${index}`;
+                slideElement.innerHTML = slideContent;
                 slideContainer.appendChild(slideElement);
                 
                 // Create thumbnail
                 const thumbnail = document.createElement('div');
                 thumbnail.className = 'thumbnail';
-                thumbnail.id = `thumbnail-${i-1}`;
-                thumbnail.onclick = () => goToSlide(i-1);
+                thumbnail.id = `thumbnail-${index}`;
+                thumbnail.onclick = () => goToSlide(index);
                 
                 const thumbnailContent = document.createElement('div');
                 thumbnailContent.className = 'thumbnail-content';
-                loadSlideContent(thumbnailContent, i);
+                thumbnailContent.innerHTML = slideContent;
                 
                 const thumbnailNumber = document.createElement('div');
                 thumbnailNumber.className = 'thumbnail-number';
-                thumbnailNumber.textContent = i;
+                thumbnailNumber.textContent = index + 1;
                 
                 thumbnail.appendChild(thumbnailContent);
                 thumbnail.appendChild(thumbnailNumber);
                 slideThumbnails.appendChild(thumbnail);
-            }
+            });
             
             // Show first slide
             showSlide(0);
         }
 
-        // Function to load slide content based on slide number
-        function loadSlideContent(element, slideNumber) {
-            // This is where we'll define the content for each slide
-            // For simplicity, I'll include a few key slides and a template for the rest
-            
-            if (slideNumber === 1) {
-                // Slide 1: Title slide
-                element.innerHTML = `
-                    <div class="slide" style="width: 1280px; height: 720px; position: relative; overflow: hidden; background-image: url('https://sfile.chatglm.cn/images-ppt/9050a2515efc.jpg'); background-size: cover; background-position: center;">
-                        <div style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; background-color: rgba(13, 27, 42, 0.85); display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; padding: 0 120px;">
-                            <h1 style="font-size: 64px; font-weight: 700; margin-bottom: 20px; color: #ffffff; line-height: 1.2;">Overuse of <span style="color: #90CAF9;">Digital Devices</span></h1>
-                            <p style="font-size: 24px; font-weight: 400; color: #64B5F6; max-width: 800px;">Understanding the Impact and Finding Balance</p>
-                            <p style="position: absolute; bottom: 50px; font-size: 20px; color: #90CAF9;">Made by Pravav Karthick</p>
-                        </div>
-                    </div>
-                `;
-            } else if (slideNumber === 2) {
-                // Slide 2: The Digital Dilemma
-                element.innerHTML = `
-                    <div class="slide" style="width: 1280px; min-height: 720px; position: relative; overflow: hidden; background-color: #0D1B2A; display: flex; flex-direction: column;">
-                        <div style="flex-grow: 1; display: flex; padding: 60px 70px;">
-                            <div style="flex: 1; display: flex; flex-direction: column; justify-content: center;">
-                                <h1 style="font-size: 40px; font-weight: 700; margin-bottom: 40px; color: #ffffff;">The <span style="color: #64B5F6;">Digital Dilemma</span></h1>
-                                <ul style="list-style: none;">
-                                    <li style="display: flex; align-items: flex-start; margin-bottom: 24px; font-size: 20px;">
-                                        <i class="material-icons" style="color: #64B5F6; margin-right: 16px; font-size: 24px;">devices</i>
-                                        <span><span style="font-weight: 600; color: #90CAF9;">Ubiquitous presence</span> of digital devices in daily life</span>
-                                    </li>
-                                    <li style="display: flex; align-items: flex-start; margin-bottom: 24px; font-size: 20px;">
-                                        <i class="material-icons" style="color: #64B5F6; margin-right: 16px; font-size: 24px;">balance</i>
-                                        <span>Fine line between <span style="font-weight: 600; color: #90CAF9;">useful and excessive</span> use</span>
-                                    </li>
-                                    <li style="display: flex; align-items: flex-start; margin-bottom: 24px; font-size: 20px;">
-                                        <i class="material-icons" style="color: #64B5F6; margin-right: 16px; font-size: 24px;">group</i>
-                                        <span>Growing concern affecting <span style="font-weight: 600; color: #90CAF9;">all age groups</span></span>
-                                    </li>
-                                    <li style="display: flex; align-items: flex-start; margin-bottom: 24px; font-size: 20px;">
-                                        <i class="material-icons" style="color: #64B5F6; margin-right: 16px; font-size: 24px;">warning</i>
-                                        <span>Significant impacts on <span style="font-weight: 600; color: #90CAF9;">physical and mental health</span></span>
-                                    </li>
-                                </ul>
-                            </div>
-                            <div style="flex: 1; display: flex; justify-content: center; align-items: center;">
-                                <div style="width: 90%; height: 90%; border-radius: 12px; overflow: hidden; box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);">
-                                    <img src="https://sfile.chatglm.cn/images-ppt/7cd9515f3ab3.jpg" alt="Person using smartphone in dark" style="width: 100%; height: 100%; object-fit: cover;">
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                `;
-            } 
-            else if (slideNumber === 3) {
-                /            margin-bottom: 30px;
-        }
-        .insights {
-            display: flex;
-            justify-content: space-between;
-            gap: 20px;
-        }
-        .insight-box {
-            flex: 1;
-            background-color: rgba(100, 181, 246, 0.1);
-            border-radius: 12px;
-            padding: 20px;
-            display: flex;
-            align-items: center;
-        }
-        .insight-icon {
-            color: #64B5F6;
-            font-size: 32px;
-            margin-right: 16px;
-        }
-        .insight-text {
-            font-size: 18px;
-            line-height: 1.4;
-        }
-        .highlight {
-            font-weight: 600;
-            color: #90CAF9;
-        }
-        .milestone {
-            font-weight: 600;
-            color: #FF7043;
-        }
-    </style>
-</head>
-<body>
-    <div class="slide">
-        <div class="content">
-            <h1 class="title">Screen Time <span class="accent">Trends Over the Years</span></h1>
-            
-            <div class="chart-container">
-                <canvas id="screenTimeChart"></canvas>
-            </div>
-            
-            <div class="insights">
-                <div class="insight-box">
-                    <i class="material-icons insight-icon">trending_up</i>
-                    <div class="insight-text">
-                        <span class="highlight">+237%</span> increase in average daily screen time since 2010
-                    </div>
-                </div>
-                <div class="insight-box">
-                    <i class="material-icons insight-icon">smartphone</i>
-                    <
-            }
-            
-            } else {
-                // Default template for other slides
-                element.innerHTML = `
-                    <div class="slide" style="width: 1280px; min-height: 720px; position: relative; overflow: hidden; background-color: #0D1B2A; display: flex; flex-direction: column;">
-                        <div style="flex-grow: 1; display: flex; flex-direction: column; justify-content: center; align-items: center; padding: 60px 70px;">
-                            <h1 style="font-size: 60px; font-weight: 700; margin-bottom: 40px; color: #ffffff; text-align: center;">Slide ${slideNumber}</h1>
-                            <p style="font-size: 24px; color: #64B5F6; text-align: center;">This is a placeholder for slide ${slideNumber}</p>
-                        </div>
-                    </div>
-                `;
-            }
-        }
-
-        // Function to show specific slide
+        // Show specific slide
         function showSlide(index) {
             // Hide all slides
             document.querySelectorAll('.slide').forEach(slide => {
@@ -461,9 +4019,19 @@
             // Update button states
             prevBtn.disabled = index === 0;
             nextBtn.disabled = index === totalSlides - 1;
+            
+            // Execute any scripts in the slide
+            const slideElement = document.getElementById(`slide-${index}`);
+            const scripts = slideElement.querySelectorAll('script');
+            scripts.forEach(script => {
+                const newScript = document.createElement('script');
+                newScript.textContent = script.textContent;
+                document.body.appendChild(newScript);
+                document.body.removeChild(newScript);
+            });
         }
 
-        // Function to navigate to specific slide
+        // Navigate to specific slide
         function goToSlide(index) {
             if (index >= 0 && index < totalSlides) {
                 currentSlide = index;
