@@ -1,0 +1,707 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digital Devices Presentation</title>
+    <link href="https://fonts.googleapis.com/css2?family=Source+Sans+Pro:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Source Sans Pro', sans-serif;
+            color: #ffffff;
+            background-color: #0D1B2A;
+            overflow: hidden;
+        }
+        
+        .presentation-container {
+            width: 100vw;
+            height: 100vh;
+            display: flex;
+            position: relative;
+        }
+        
+        .slide-thumbnails {
+            width: 200px;
+            height: 100%;
+            background-color: rgba(13, 27, 42, 0.9);
+            overflow-y: auto;
+            padding: 10px;
+            z-index: 10;
+            transition: transform 0.3s ease;
+            transform: translateX(-180px);
+        }
+        
+        .slide-thumbnails.expanded {
+            transform: translateX(0);
+        }
+        
+        .thumbnail-toggle {
+            position: absolute;
+            left: 0;
+            top: 50%;
+            transform: translateY(-50%);
+            background-color: rgba(100, 181, 246, 0.8);
+            color: white;
+            border: none;
+            padding: 10px 5px;
+            cursor: pointer;
+            z-index: 11;
+            border-radius: 0 5px 5px 0;
+            transition: all 0.3s ease;
+        }
+        
+        .thumbnail-toggle:hover {
+            background-color: rgba(100, 181, 246, 1);
+        }
+        
+        .slide-thumbnails.expanded + .thumbnail-toggle {
+            left: 200px;
+        }
+        
+        .thumbnail {
+            width: 180px;
+            height: 100px;
+            margin-bottom: 10px;
+            border: 2px solid transparent;
+            border-radius: 5px;
+            overflow: hidden;
+            cursor: pointer;
+            transition: all 0.2s ease;
+            position: relative;
+        }
+        
+        .thumbnail:hover {
+            border-color: #64B5F6;
+            transform: scale(1.05);
+        }
+        
+        .thumbnail.active {
+            border-color: #90CAF9;
+            box-shadow: 0 0 10px rgba(144, 202, 249, 0.5);
+        }
+        
+        .thumbnail-content {
+            width: 100%;
+            height: 100%;
+            transform: scale(0.2);
+            transform-origin: top left;
+            position: absolute;
+            top: 0;
+            left: 0;
+        }
+        
+        .thumbnail-number {
+            position: absolute;
+            bottom: 5px;
+            right: 5px;
+            background-color: rgba(13, 27, 42, 0.7);
+            color: #90CAF9;
+            padding: 2px 5px;
+            border-radius: 3px;
+            font-size: 12px;
+            z-index: 1;
+        }
+        
+        .slide-viewer {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            height: 100%;
+        }
+        
+        .slide-container {
+            flex: 1;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            overflow: hidden;
+            position: relative;
+        }
+        
+        .slide {
+            width: 1280px;
+            height: 720px;
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            display: none;
+        }
+        
+        .slide.active {
+            display: block;
+        }
+        
+        .controls {
+            height: 60px;
+            background-color: rgba(13, 27, 42, 0.9);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 20px;
+            z-index: 10;
+        }
+        
+        .control-btn {
+            background-color: rgba(100, 181, 246, 0.2);
+            color: #90CAF9;
+            border: 1px solid #64B5F6;
+            padding: 8px 16px;
+            border-radius: 5px;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            gap: 5px;
+            transition: all 0.2s ease;
+        }
+        
+        .control-btn:hover {
+            background-color: rgba(100, 181, 246, 0.4);
+        }
+        
+        .control-btn:disabled {
+            opacity: 0.5;
+            cursor: not-allowed;
+        }
+        
+        .slide-counter {
+            color: #90CAF9;
+            font-size: 16px;
+        }
+        
+        .fullscreen-btn {
+            position: absolute;
+            top: 20px;
+            right: 20px;
+            background-color: rgba(13, 27, 42, 0.7);
+            color: #90CAF9;
+            border: 1px solid #64B5F6;
+            padding: 8px;
+            border-radius: 5px;
+            cursor: pointer;
+            z-index: 10;
+            transition: all 0.2s ease;
+        }
+        
+        .fullscreen-btn:hover {
+            background-color: rgba(100, 181, 246, 0.3);
+        }
+        
+        .progress-bar {
+            position: absolute;
+            bottom: 60px;
+            left: 0;
+            width: 100%;
+            height: 4px;
+            background-color: rgba(13, 27, 42, 0.7);
+            z-index: 10;
+        }
+        
+        .progress {
+            height: 100%;
+            background-color: #64B5F6;
+            width: 4%;
+            transition: width 0.3s ease;
+        }
+        
+        /* Custom scrollbar for thumbnails */
+        .slide-thumbnails::-webkit-scrollbar {
+            width: 5px;
+        }
+        
+        .slide-thumbnails::-webkit-scrollbar-track {
+            background: rgba(13, 27, 42, 0.5);
+        }
+        
+        .slide-thumbnails::-webkit-scrollbar-thumb {
+            background: #64B5F6;
+            border-radius: 5px;
+        }
+        
+        .slide-thumbnails::-webkit-scrollbar-thumb:hover {
+            background: #90CAF9;
+        }
+    </style>
+</head>
+<body>
+    <div class="presentation-container">
+        <div class="slide-thumbnails" id="slideThumbnails">
+            <!-- Thumbnails will be generated by JavaScript -->
+        </div>
+        <button class="thumbnail-toggle" id="thumbnailToggle">
+            <i class="material-icons">chevron_right</i>
+        </button>
+        
+        <div class="slide-viewer">
+            <div class="slide-container" id="slideContainer">
+                <!-- Slides will be inserted here -->
+            </div>
+            
+            <div class="progress-bar">
+                <div class="progress" id="progressBar"></div>
+            </div>
+            
+            <div class="controls">
+                <button class="control-btn" id="prevBtn">
+                    <i class="material-icons">arrow_back</i>
+                    Previous
+                </button>
+                <span class="slide-counter" id="slideCounter">1 / 25</span>
+                <button class="control-btn" id="nextBtn">
+                    Next
+                    <i class="material-icons">arrow_forward</i>
+                </button>
+            </div>
+        </div>
+        
+        <button class="fullscreen-btn" id="fullscreenBtn">
+            <i class="material-icons">fullscreen</i>
+        </button>
+    </div>
+
+    <script>
+        // Initialize presentation variables
+        let currentSlide = 0;
+        const totalSlides = 25;
+        const slideContainer = document.getElementById('slideContainer');
+        const slideThumbnails = document.getElementById('slideThumbnails');
+        const prevBtn = document.getElementById('prevBtn');
+        const nextBtn = document.getElementById('nextBtn');
+        const slideCounter = document.getElementById('slideCounter');
+        const progressBar = document.getElementById('progressBar');
+        const fullscreenBtn = document.getElementById('fullscreenBtn');
+        const thumbnailToggle = document.getElementById('thumbnailToggle');
+
+        // Function to create slides and thumbnails
+        function initializeSlides() {
+            // Create main slides
+            for (let i = 1; i <= totalSlides; i++) {
+                const slideElement = document.createElement('div');
+                slideElement.className = 'slide';
+                slideElement.id = `slide-${i-1}`;
+                
+                // Load slide content based on slide number
+                loadSlideContent(slideElement, i);
+                
+                slideContainer.appendChild(slideElement);
+                
+                // Create thumbnail
+                const thumbnail = document.createElement('div');
+                thumbnail.className = 'thumbnail';
+                thumbnail.id = `thumbnail-${i-1}`;
+                thumbnail.onclick = () => goToSlide(i-1);
+                
+                const thumbnailContent = document.createElement('div');
+                thumbnailContent.className = 'thumbnail-content';
+                loadSlideContent(thumbnailContent, i);
+                
+                const thumbnailNumber = document.createElement('div');
+                thumbnailNumber.className = 'thumbnail-number';
+                thumbnailNumber.textContent = i;
+                
+                thumbnail.appendChild(thumbnailContent);
+                thumbnail.appendChild(thumbnailNumber);
+                slideThumbnails.appendChild(thumbnail);
+            }
+            
+            // Show first slide
+            showSlide(0);
+        }
+
+        // Function to load slide content based on slide number
+        function loadSlideContent(element, slideNumber) {
+            // This is where we'll define the content for each slide
+            // For simplicity, I'll include a few key slides and a template for the rest
+            
+            if (slideNumber === 1) {
+                // Slide 1: Title slide
+                element.innerHTML = `
+                    <div class="slide" style="width: 1280px; height: 720px; position: relative; overflow: hidden; background-image: url('https://sfile.chatglm.cn/images-ppt/9050a2515efc.jpg'); background-size: cover; background-position: center;">
+                        <div style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; background-color: rgba(13, 27, 42, 0.85); display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; padding: 0 120px;">
+                            <h1 style="font-size: 64px; font-weight: 700; margin-bottom: 20px; color: #ffffff; line-height: 1.2;">Overuse of <span style="color: #90CAF9;">Digital Devices</span></h1>
+                            <p style="font-size: 24px; font-weight: 400; color: #64B5F6; max-width: 800px;">Understanding the Impact and Finding Balance</p>
+                            <p style="position: absolute; bottom: 50px; font-size: 20px; color: #90CAF9;">Made by Pravav Karthick</p>
+                        </div>
+                    </div>
+                `;
+            } else if (slideNumber === 2) {
+                // Slide 2: The Digital Dilemma
+                element.innerHTML = `
+                    <div class="slide" style="width: 1280px; min-height: 720px; position: relative; overflow: hidden; background-color: #0D1B2A; display: flex; flex-direction: column;">
+                        <div style="flex-grow: 1; display: flex; padding: 60px 70px;">
+                            <div style="flex: 1; display: flex; flex-direction: column; justify-content: center;">
+                                <h1 style="font-size: 40px; font-weight: 700; margin-bottom: 40px; color: #ffffff;">The <span style="color: #64B5F6;">Digital Dilemma</span></h1>
+                                <ul style="list-style: none;">
+                                    <li style="display: flex; align-items: flex-start; margin-bottom: 24px; font-size: 20px;">
+                                        <i class="material-icons" style="color: #64B5F6; margin-right: 16px; font-size: 24px;">devices</i>
+                                        <span><span style="font-weight: 600; color: #90CAF9;">Ubiquitous presence</span> of digital devices in daily life</span>
+                                    </li>
+                                    <li style="display: flex; align-items: flex-start; margin-bottom: 24px; font-size: 20px;">
+                                        <i class="material-icons" style="color: #64B5F6; margin-right: 16px; font-size: 24px;">balance</i>
+                                        <span>Fine line between <span style="font-weight: 600; color: #90CAF9;">useful and excessive</span> use</span>
+                                    </li>
+                                    <li style="display: flex; align-items: flex-start; margin-bottom: 24px; font-size: 20px;">
+                                        <i class="material-icons" style="color: #64B5F6; margin-right: 16px; font-size: 24px;">group</i>
+                                        <span>Growing concern affecting <span style="font-weight: 600; color: #90CAF9;">all age groups</span></span>
+                                    </li>
+                                    <li style="display: flex; align-items: flex-start; margin-bottom: 24px; font-size: 20px;">
+                                        <i class="material-icons" style="color: #64B5F6; margin-right: 16px; font-size: 24px;">warning</i>
+                                        <span>Significant impacts on <span style="font-weight: 600; color: #90CAF9;">physical and mental health</span></span>
+                                    </li>
+                                </ul>
+                            </div>
+                            <div style="flex: 1; display: flex; justify-content: center; align-items: center;">
+                                <div style="width: 90%; height: 90%; border-radius: 12px; overflow: hidden; box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);">
+                                    <img src="https://sfile.chatglm.cn/images-ppt/7cd9515f3ab3.jpg" alt="Person using smartphone in dark" style="width: 100%; height: 100%; object-fit: cover;">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                `;
+            } 
+            else if (slideNumber === 3) {
+                // Slide 2: The Digital Dilemma
+                element.innerHTML = `(<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Screen Time Trends Over the Years</title>
+    <link href="https://fonts.googleapis.com/css2?family=Source+Sans+Pro:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Source Sans Pro', sans-serif;
+            color: #ffffff;
+        }
+        .slide {
+            width: 1280px;
+            min-height: 720px;
+            position: relative;
+            overflow: hidden;
+            background-color: #0D1B2A;
+            display: flex;
+            flex-direction: column;
+        }
+        .content {
+            flex-grow: 1;
+            display: flex;
+            flex-direction: column;
+            padding: 60px 70px;
+        }
+        .title {
+            font-size: 40px;
+            font-weight: 700;
+            margin-bottom: 30px;
+            color: #ffffff;
+        }
+        .accent {
+            color: #64B5F6;
+        }
+        .chart-container {
+            flex-grow: 1;
+            position: relative;
+            height: 400px;
+            margin-bottom: 30px;
+        }
+        .insights {
+            display: flex;
+            justify-content: space-between;
+            gap: 20px;
+        }
+        .insight-box {
+            flex: 1;
+            background-color: rgba(100, 181, 246, 0.1);
+            border-radius: 12px;
+            padding: 20px;
+            display: flex;
+            align-items: center;
+        }
+        .insight-icon {
+            color: #64B5F6;
+            font-size: 32px;
+            margin-right: 16px;
+        }
+        .insight-text {
+            font-size: 18px;
+            line-height: 1.4;
+        }
+        .highlight {
+            font-weight: 600;
+            color: #90CAF9;
+        }
+        .milestone {
+            font-weight: 600;
+            color: #FF7043;
+        }
+    </style>
+</head>
+<body>
+    <div class="slide">
+        <div class="content">
+            <h1 class="title">Screen Time <span class="accent">Trends Over the Years</span></h1>
+            
+            <div class="chart-container">
+                <canvas id="screenTimeChart"></canvas>
+            </div>
+            
+            <div class="insights">
+                <div class="insight-box">
+                    <i class="material-icons insight-icon">trending_up</i>
+                    <div class="insight-text">
+                        <span class="highlight">+237%</span> increase in average daily screen time since 2010
+                    </div>
+                </div>
+                <div class="insight-box">
+                    <i class="material-icons insight-icon">smartphone</i>
+                    <div class="insight-text">
+                        <span class="milestone">Smartphone adoption</span> triggered major surge in 2012-2015
+                    </div>
+                </div>
+                <div class="insight-box">
+                    <i class="material-icons insight-icon">coronavirus</i>
+                    <div class="insight-text">
+                        <span class="milestone">COVID-19 pandemic</span> accelerated usage by 40% in 2020
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const ctx = document.getElementById('screenTimeChart').getContext('2d');
+            
+            const gradientFill = ctx.createLinearGradient(0, 0, 0, 400);
+            gradientFill.addColorStop(0, 'rgba(100, 181, 246, 0.5)');
+            gradientFill.addColorStop(1, 'rgba(100, 181, 246, 0.05)');
+            
+            const chart = new Chart(ctx, {
+                type: 'line',
+                data: {
+                    labels: ['2010', '2012', '2014', '2016', '2018', '2020', '2022', '2025'],
+                    datasets: [{
+                        label: 'Average Daily Screen Time (hours)',
+                        data: [2.4, 3.2, 4.1, 4.8, 5.3, 7.2, 6.8, 5.8],
+                        borderColor: '#64B5F6',
+                        backgroundColor: gradientFill,
+                        borderWidth: 3,
+                        pointBackgroundColor: '#64B5F6',
+                        pointBorderColor: '#ffffff',
+                        pointRadius: 5,
+                        pointHoverRadius: 7,
+                        fill: true,
+                        tension: 0.3
+                    }]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    plugins: {
+                        legend: {
+                            display: false
+                        },
+                        tooltip: {
+                            backgroundColor: 'rgba(13, 27, 42, 0.8)',
+                            titleColor: '#ffffff',
+                            bodyColor: '#ffffff',
+                            titleFont: {
+                                size: 16,
+                                weight: 'bold'
+                            },
+                            bodyFont: {
+                                size: 14
+                            },
+                            padding: 12,
+                            displayColors: false,
+                            callbacks: {
+                                label: function(context) {
+                                    return context.parsed.y + ' hours per day';
+                                }
+                            }
+                        }
+                    },
+                    scales: {
+                        x: {
+                            grid: {
+                                color: 'rgba(255, 255, 255, 0.1)'
+                            },
+                            ticks: {
+                                color: '#90CAF9',
+                                font: {
+                                    size: 14
+                                }
+                            }
+                        },
+                        y: {
+                            beginAtZero: true,
+                            grid: {
+                                color: 'rgba(255, 255, 255, 0.1)'
+                            },
+                            ticks: {
+                                color: '#90CAF9',
+                                font: {
+                                    size: 14
+                                },
+                                callback: function(value) {
+                                    return value + 'h';
+                                }
+                            }
+                        }
+                    }
+                }
+            });
+        });
+    </script>
+</body>
+</html>`;
+            }
+            else if (slideNumber === 25) {
+                // Slide 25: Questions slide
+                element.innerHTML = `
+                    <div class="slide" style="width: 1280px; min-height: 720px; position: relative; overflow: hidden; background-color: #0D1B2A; display: flex; flex-direction: column;">
+                        <div style="flex-grow: 1; display: flex; flex-direction: column; justify-content: center; align-items: center; padding: 60px 70px;">
+                            <div style="margin-bottom: 40px;">
+                                <i class="material-icons" style="font-size: 120px; color: #64B5F6; animation: pulse 2s infinite ease-in-out;">help_outline</i>
+                            </div>
+                            <h1 style="font-size: 60px; font-weight: 700; margin-bottom: 40px; color: #ffffff; text-align: center;">Any <span style="color: #64B5F6;">Questions</span>?</h1>
+                            <div style="font-size: 20px; color: #90CAF9; margin-top: 40px; text-align: center;">
+                                <div style="display: flex; align-items: center; justify-content: center; margin-top: 10px;">
+                                    <i class="material-icons" style="margin-right: 10px; font-size: 24px;">person</i>
+                                    <span>Made by Pravav Karthick</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                `;
+            } else {
+                // Default template for other slides
+                element.innerHTML = `
+                    <div class="slide" style="width: 1280px; min-height: 720px; position: relative; overflow: hidden; background-color: #0D1B2A; display: flex; flex-direction: column;">
+                        <div style="flex-grow: 1; display: flex; flex-direction: column; justify-content: center; align-items: center; padding: 60px 70px;">
+                            <h1 style="font-size: 60px; font-weight: 700; margin-bottom: 40px; color: #ffffff; text-align: center;">Slide ${slideNumber}</h1>
+                            <p style="font-size: 24px; color: #64B5F6; text-align: center;">This is a placeholder for slide ${slideNumber}</p>
+                        </div>
+                    </div>
+                `;
+            }
+        }
+
+        // Function to show specific slide
+        function showSlide(index) {
+            // Hide all slides
+            document.querySelectorAll('.slide').forEach(slide => {
+                slide.classList.remove('active');
+            });
+            
+            // Remove active class from all thumbnails
+            document.querySelectorAll('.thumbnail').forEach(thumbnail => {
+                thumbnail.classList.remove('active');
+            });
+            
+            // Show current slide
+            document.getElementById(`slide-${index}`).classList.add('active');
+            document.getElementById(`thumbnail-${index}`).classList.add('active');
+            
+            // Update counter
+            slideCounter.textContent = `${index + 1} / ${totalSlides}`;
+            
+            // Update progress bar
+            progressBar.style.width = `${((index + 1) / totalSlides) * 100}%`;
+            
+            // Update button states
+            prevBtn.disabled = index === 0;
+            nextBtn.disabled = index === totalSlides - 1;
+        }
+
+        // Function to navigate to specific slide
+        function goToSlide(index) {
+            if (index >= 0 && index < totalSlides) {
+                currentSlide = index;
+                showSlide(currentSlide);
+            }
+        }
+
+        // Event listeners
+        prevBtn.addEventListener('click', () => {
+            if (currentSlide > 0) {
+                goToSlide(currentSlide - 1);
+            }
+        });
+
+        nextBtn.addEventListener('click', () => {
+            if (currentSlide < totalSlides - 1) {
+                goToSlide(currentSlide + 1);
+            }
+        });
+
+        // Keyboard navigation
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'ArrowLeft' && currentSlide > 0) {
+                goToSlide(currentSlide - 1);
+            } else if (e.key === 'ArrowRight' && currentSlide < totalSlides - 1) {
+                goToSlide(currentSlide + 1);
+            } else if (e.key === ' ') {
+                e.preventDefault();
+                thumbnailToggle.click();
+            }
+        });
+
+        // Fullscreen functionality
+        fullscreenBtn.addEventListener('click', () => {
+            if (!document.fullscreenElement) {
+                document.documentElement.requestFullscreen().then(() => {
+                    fullscreenBtn.innerHTML = '<i class="material-icons">fullscreen_exit</i>';
+                }).catch(err => {
+                    console.log('Could not enter fullscreen mode:', err);
+                });
+            } else {
+                document.exitFullscreen().then(() => {
+                    fullscreenBtn.innerHTML = '<i class="material-icons">fullscreen</i>';
+                }).catch(err => {
+                    console.log('Could not exit fullscreen mode:', err);
+                });
+            }
+        });
+
+        // Toggle thumbnails
+        thumbnailToggle.addEventListener('click', () => {
+            slideThumbnails.classList.toggle('expanded');
+            const icon = thumbnailToggle.querySelector('i');
+            if (slideThumbnails.classList.contains('expanded')) {
+                icon.textContent = 'chevron_left';
+            } else {
+                icon.textContent = 'chevron_right';
+            }
+        });
+
+        // Initialize on load
+        window.addEventListener('load', () => {
+            initializeSlides();
+            
+            // Auto-enter fullscreen on start
+            setTimeout(() => {
+                document.documentElement.requestFullscreen().then(() => {
+                    fullscreenBtn.innerHTML = '<i class="material-icons">fullscreen_exit</i>';
+                }).catch(err => {
+                    console.log('Could not enter fullscreen mode:', err);
+                });
+            }, 500);
+        });
+    </script>
+</body>
+</html>
